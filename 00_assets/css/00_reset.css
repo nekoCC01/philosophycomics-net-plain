@@ -29,10 +29,11 @@ p {
     font-weight: normal;
 }
 
-/* https://livebook.manning.com/book/css-in-depth-second-edition/chapter-8#91 */
+/* https://livebook.manning.com/book/css-in-depth-second-edition/chapter-8#91 ; 100svb-idea from Vanilla Web Example Project (Firtman)  */
 
 body {
     margin: unset;
+    min-block-size: 100svb;
 }
 
 button,
