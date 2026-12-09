@@ -1,0 +1,56 @@
+storyboard-gallery {
+    --storyboard-primary: #303030;
+    --sg-ink: color-mix(in srgb, var(--storyboard-primary), black 65%);
+    --sg-stage: color-mix(in srgb, var(--storyboard-primary), black 78%);
+    --sg-paper: color-mix(in srgb, var(--storyboard-primary), white 97%);
+    --sg-muted: color-mix(in srgb, var(--storyboard-primary), white 62%);
+    --sg-light: color-mix(in srgb, var(--storyboard-primary), white 94%);
+    display: block;
+    background: var(--sg-paper);
+    color: var(--sg-ink);
+}
+
+storyboard-gallery [hidden] { display: none !important; }
+storyboard-gallery button { cursor: pointer; font: inherit; }
+storyboard-gallery button:disabled { cursor: default; opacity: .25; }
+storyboard-gallery button:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+
+storyboard-gallery .sg-heading { padding-block: clamp(2rem, 5vw, 4rem); text-align: center; }
+storyboard-gallery h1 { font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 400; text-wrap: balance; }
+storyboard-gallery .sg-stage { background: var(--sg-stage); color: var(--sg-light); padding-block-start: clamp(2rem, 4vw, 3rem); }
+storyboard-gallery .sg-images { align-items: center; }
+storyboard-gallery .sg-main { grid-column: 5 / 9; grid-row: 1; position: relative; margin: 0; min-width: 0; }
+storyboard-gallery .sg-main-image { width: 100%; height: clamp(20rem, 58svh, 42rem); object-fit: contain; }
+storyboard-gallery .sg-preview { grid-row: 1; padding: 0; border: 0; background: transparent; opacity: .45; transition: opacity .2s; }
+storyboard-gallery .sg-preview:hover, storyboard-gallery .sg-preview:focus-visible { opacity: .9; }
+storyboard-gallery .sg-preview-prev { grid-column: 2 / 4; }
+storyboard-gallery .sg-preview-next { grid-column: 10 / 12; }
+storyboard-gallery .sg-preview img { width: 100%; height: clamp(12rem, 36svh, 26rem); object-fit: contain; }
+storyboard-gallery .sg-zoom { display: grid; place-items: center; margin: .75rem auto 0; padding: .6rem; color: var(--sg-light); background: transparent; border: 1px solid var(--sg-muted); border-radius: 50%; }
+storyboard-gallery .sg-image-error { display: block; text-align: center; padding: 1rem; }
+storyboard-gallery .sg-navigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(.5rem, 2vw, 1.5rem); padding-block: 1.5rem 2rem; }
+storyboard-gallery .sg-arrow { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border: 1px solid var(--sg-muted); border-radius: 50%; background: transparent; color: inherit; }
+storyboard-gallery .sg-arrow:not(:disabled):hover, storyboard-gallery .sg-zoom:hover { background: color-mix(in srgb, var(--sg-stage), white 15%); }
+storyboard-gallery .sg-next svg { transform: rotate(180deg); }
+storyboard-gallery .sg-dots { display: flex; flex-wrap: wrap; justify-content: center; max-width: 65%; }
+storyboard-gallery .sg-dots button { display: grid; place-items: center; width: 2rem; height: 2.75rem; padding: 0; border: 0; background: transparent; color: inherit; }
+storyboard-gallery .sg-dots span { width: .45rem; height: .45rem; border: 1px solid var(--sg-muted); border-radius: 50%; }
+storyboard-gallery .sg-dots [aria-current] span { background: currentColor; border-color: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, var(--sg-stage), white 15%); }
+storyboard-gallery .sg-status { flex-basis: 100%; text-align: center; color: var(--sg-muted); font-size: .75rem; letter-spacing: .15em; font-variant-numeric: tabular-nums; }
+storyboard-gallery .sg-caption { padding-block: clamp(2.5rem, 6vw, 5rem); min-height: 9rem; }
+storyboard-gallery .sg-caption > .prose { grid-column: 3 / 11; }
+storyboard-gallery .sg-caption-title { text-align: center; }
+storyboard-gallery .sg-caption-body:not(:empty) { margin-block-start: 1.5rem; }
+storyboard-gallery .sg-dialog { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 4.5rem 1rem 1rem; border: 0; background: var(--sg-stage); color: var(--sg-light); overflow: auto; }
+storyboard-gallery .sg-dialog::backdrop { background: var(--sg-stage); }
+storyboard-gallery .sg-dialog > img { display: block; width: auto; max-width: 100%; height: auto; margin: auto; }
+storyboard-gallery .sg-close { position: fixed; top: 1rem; right: 1rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--sg-muted); border-radius: 50%; background: var(--sg-stage); color: inherit; }
+
+@media (max-width: 47.999rem) {
+    storyboard-gallery .sg-preview { display: none; }
+    storyboard-gallery .sg-main { grid-column: 1 / -1; }
+    storyboard-gallery .sg-main-image { height: clamp(20rem, 60svh, 40rem); }
+    storyboard-gallery .sg-caption > .prose { grid-column: 1 / -1; }
+    storyboard-gallery .sg-navigation { column-gap: .5rem; }
+    storyboard-gallery .sg-dots button { width: 1.6rem; }
+}
