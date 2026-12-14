@@ -1,0 +1,1998 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-14T14:43:29.843Z",
+  "status": {
+    "complete": false,
+    "exportErrors": [],
+    "missingProperties": [],
+    "unresolvedRelations": [
+      {
+        "from": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+        "to": "612fe91c-aced-4704-8ebc-302e13d8c68f",
+        "property": "Begriffe"
+      },
+      {
+        "from": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+        "to": "6e8ebf37-eecf-46c7-81b5-895133fdb414",
+        "property": "Begriffe"
+      },
+      {
+        "from": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+        "to": "3ad6ed07-446a-4b14-ac35-d8c8492ba631",
+        "property": "Philosophen"
+      },
+      {
+        "from": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+        "to": "a7ebcb4f-39da-4782-82e2-4e3c7b47af71",
+        "property": "Kontexte"
+      },
+      {
+        "from": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+        "to": "c732a759-d552-4e83-8e7f-6c5b630f92e4",
+        "property": "Werke"
+      },
+      {
+        "from": "2e60b395-a2ae-80b7-bf57-dd9df0000809",
+        "to": "2e60b395-a2ae-8066-8b6f-d673655386e4",
+        "property": "Autor"
+      },
+      {
+        "from": "1b50b395-a2ae-8050-80bc-e93f6f23869b",
+        "to": "55cd970a-5d14-453d-9b0f-9a7d511eaa6e",
+        "property": "Autor"
+      },
+      {
+        "from": "95d08cfb-4158-4f17-8c76-6ca9755c8f6e",
+        "to": "de153508-cbda-4d8a-b2ac-ac864c755679",
+        "property": "Autor"
+      },
+      {
+        "from": "9e9678ce-1317-46b6-a7c3-98c910443f3c",
+        "to": "b81fabe2-f2e3-4bd8-80fb-43905e071868",
+        "property": "Autor"
+      },
+      {
+        "from": "9e9678ce-1317-46b6-a7c3-98c910443f3c",
+        "to": "b81fabe2-f2e3-4bd8-80fb-43905e071868",
+        "property": "Herausgeber"
+      },
+      {
+        "from": "9e9678ce-1317-46b6-a7c3-98c910443f3c",
+        "to": "acabbc58-c1aa-4d65-89b0-eed1445cd70f",
+        "property": "Herausgeber"
+      },
+      {
+        "from": "5401bcb8-73b1-451a-bca1-a27db8f7a1f9",
+        "to": "e1ed3d82-2e9d-42bb-8e02-de867bbb392b",
+        "property": "Autor"
+      },
+      {
+        "from": "030c4c47-ef6f-47ab-b414-415f28ba660c",
+        "to": "0b203c06-aadf-4b94-aadb-85c9d45bf3b3",
+        "property": "Begriffe"
+      },
+      {
+        "from": "a38751b5-ab2c-4ef9-b2bf-1c2c7f838f7d",
+        "to": "171b58d1-602e-4fb4-b1b8-39d25141dc01",
+        "property": "Begriffe"
+      },
+      {
+        "from": "a38751b5-ab2c-4ef9-b2bf-1c2c7f838f7d",
+        "to": "2991e2d7-22fe-48d4-8e07-671c0e0f93b4",
+        "property": "Kontexte"
+      }
+    ],
+    "notes": [
+      "Markdown contains readable body content. Original Notion block IDs and formatting remain in the raw export.",
+      "Only explicit Notion relations are included. Textual book mentions are not inferred relations.",
+      "Notion-hosted attachment URLs can expire."
+    ]
+  },
+  "theses": [
+    {
+      "id": "20e0b395-a2ae-8001-a7f2-c85acc7311c7",
+      "title": "Du bist das Universum",
+      "notionUrl": "https://app.notion.com/p/Du-bist-das-Universum-20e0b395a2ae8001a7f2c85acc7311c7",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "20e0b395-a2ae-804d-b569-fd7631887c71"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "20e0b395-a2ae-808d-8ce2-e5f96d9ee84a",
+          "2e70b395-a2ae-80c5-8f9b-cb9e16da93d2"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "1320b395-a2ae-80ea-a142-d81b877e15b8",
+      "title": "Die Biologie weist das Geschlecht zu",
+      "notionUrl": "https://app.notion.com/p/Die-Biologie-weist-das-Geschlecht-zu-1320b395a2ae80eaa142d81b877e15b8",
+      "content": "",
+      "tags": [
+        "Identität"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "1320b395-a2ae-807a-a91b-e7c90c40b2dc",
+          "1320b395-a2ae-8082-a0e0-d766101db55b",
+          "1320b395-a2ae-804c-b844-dc5b095011fb"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "1320b395-a2ae-8073-bc6c-ec7a959d4a56"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "12d0b395-a2ae-80aa-9f84-f9fb16a2bd5b",
+      "title": "Der Markt regelt alles",
+      "notionUrl": "https://app.notion.com/p/Der-Markt-regelt-alles-12d0b395a2ae80aa9f84f9fb16a2bd5b",
+      "content": "",
+      "tags": [
+        "Wirtschaft",
+        "Politik"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "12d0b395-a2ae-8063-93fd-df0c31af61aa"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "63032c0c-670c-4ae6-88ee-6fa274a8d1c4",
+          "1860b395-a2ae-8058-a0fa-c036fec1cea3",
+          "1860b395-a2ae-8028-8962-ca4af5ae1315"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "11a0b395-a2ae-8040-866f-e053a34ed900",
+      "title": "Demokratie ist die beste Staatsform",
+      "notionUrl": "https://app.notion.com/p/Demokratie-ist-die-beste-Staatsform-11a0b395a2ae8040866fe053a34ed900",
+      "content": "",
+      "tags": [
+        "Politik"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "1b50b395-a2ae-8097-8df3-cff41d525d29"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "11a0b395-a2ae-8006-9057-d66ab62aa955"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "11a0b395-a2ae-80fa-8697-ed5e23f0708b",
+      "title": "Ich denke, also bin ich",
+      "notionUrl": "https://app.notion.com/p/Ich-denke-also-bin-ich-11a0b395a2ae80fa8697ed5e23f0708b",
+      "content": "→ Descartes",
+      "tags": [
+        "Erkenntnistheorie"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "11a0b395-a2ae-8005-a89f-e97380d5d994"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [],
+        "Werke": []
+      }
+    },
+    {
+      "id": "1190b395-a2ae-8050-85f5-da76773b51ea",
+      "title": "Die Freiheit des Individuums steht über allem",
+      "notionUrl": "https://app.notion.com/p/Die-Freiheit-des-Individuums-steht-ber-allem-1190b395a2ae805085f5da76773b51ea",
+      "content": "",
+      "tags": [
+        "Politik",
+        "Wirtschaft"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "1190b395-a2ae-804d-b02a-c8039bb91818",
+          "1190b395-a2ae-80c9-a9a1-d130c63a95b1"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "1860b395-a2ae-8058-a0fa-c036fec1cea3"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "1180b395-a2ae-8033-b046-eba88eff8407",
+      "title": "Das System ist Schuld",
+      "notionUrl": "https://app.notion.com/p/Das-System-ist-Schuld-1180b395a2ae8033b046eba88eff8407",
+      "content": "",
+      "tags": [
+        "Wirtschaft",
+        "Politik"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "1180b395-a2ae-80b1-8502-ea30c75ffa91",
+          "1860b395-a2ae-8058-a0fa-c036fec1cea3"
+        ],
+        "Fragen": [],
+        "PRO-Argumentationen": [],
+        "Werke": []
+      }
+    },
+    {
+      "id": "1180b395-a2ae-8002-9d83-f1c155373864",
+      "title": "Menschen sind Schuld",
+      "notionUrl": "https://app.notion.com/p/Menschen-sind-Schuld-1180b395a2ae80029d83f1c155373864",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "1180b395-a2ae-80b1-8502-ea30c75ffa91"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "f7d5de56-8de9-4b56-8e27-5c4b87e08656",
+      "title": "Es gibt das Nichts",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-das-Nichts-f7d5de568de94b568e275c4b87e08656",
+      "content": "Vgl <> Parmenides: Das Sein ist",
+      "tags": [
+        "Ontologie"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [],
+        "Fragen": [],
+        "PRO-Argumentationen": [
+          "76c8c3b8-64f8-45a9-afcd-64889448c962"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772",
+      "title": "Eine tiefere Dimension des ICHS (das SELBST) muss freigelegt werden",
+      "notionUrl": "https://app.notion.com/p/Eine-tiefere-Dimension-des-ICHS-das-SELBST-muss-freigelegt-werden-3c7a572d7d7d4f0abf21cb2d6fd9d772",
+      "content": "[https://drive.google.com/drive/u/0/folders/1pPkk8z3DUHByp7LYGeK9213fRWR29HPL](<https://drive.google.com/drive/u/0/folders/1pPkk8z3DUHByp7LYGeK9213fRWR29HPL>)\n\nVorüberlegungen\n\n[https://docs.google.com/document/d/1mgq-O\\_gr5YIacbWZUPt47BGbc4wilvemODB3cs-iKio/edit](<https://docs.google.com/document/d/1mgq-O_gr5YIacbWZUPt47BGbc4wilvemODB3cs-iKio/edit>)",
+      "tags": [
+        "Erkenntnistheorie",
+        "Spiritualität"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "3713bdc5-b2d5-4a99-9b28-b2760708f4e9"
+        ],
+        "Fragen": [
+          "9832e65d-ba75-4282-b6fb-42580af19691",
+          "3b3d9f58-2c1f-4131-bce3-38262a4cc091"
+        ],
+        "PRO-Argumentationen": [
+          "22b69f1b-ede2-4a3f-bbeb-7871cab0ff5c",
+          "07a69f44-4bd8-4258-b86b-adc118f35a77"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "fcb32d5e-b5f2-4220-a285-6f7f03795cb2",
+      "title": "Der Mensch braucht einen Staat.",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-braucht-einen-Staat-fcb32d5eb5f24220a2856f7f03795cb2",
+      "content": "",
+      "tags": [
+        "Politik"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "131b6a03-7b90-4f38-b0ab-625af4819ff2",
+          "63032c0c-670c-4ae6-88ee-6fa274a8d1c4"
+        ],
+        "Fragen": [
+          "ea6fb848-2941-441f-b0aa-5edb2bb2127b",
+          "9832e65d-ba75-4282-b6fb-42580af19691"
+        ],
+        "PRO-Argumentationen": [
+          "1190b395-a2ae-804d-b02a-c8039bb91818",
+          "1190b395-a2ae-80c9-a9a1-d130c63a95b1",
+          "11a0b395-a2ae-80c6-941b-fe8fa9be9aa5",
+          "12d0b395-a2ae-80b8-84be-d84c2c078e76",
+          "12d0b395-a2ae-8063-93fd-df0c31af61aa"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "87049783-05ec-4a10-87d0-08c07e4d0988",
+      "title": "Es gibt eine objektive Wirklichkeit.",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-eine-objektive-Wirklichkeit-8704978305ec4a1087d008c07e4d0988",
+      "content": "",
+      "tags": [
+        "Ontologie",
+        "Erkenntnistheorie",
+        "Welt"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "74d07942-4d5c-417d-9a6a-a0e23aecfc1f",
+          "2e70b395-a2ae-80c5-8f9b-cb9e16da93d2"
+        ],
+        "Fragen": [
+          "8c249223-ac42-415b-abdc-28bebd9606e7"
+        ],
+        "PRO-Argumentationen": [
+          "528e6bb3-1a36-42c2-ac0e-aae6e5c1b4e6"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "177b80bd-7367-4964-acb4-f019c05be0d0",
+      "title": "Die Welt geht unter",
+      "notionUrl": "https://app.notion.com/p/Die-Welt-geht-unter-177b80bd73674964acb4f019c05be0d0",
+      "content": "[https://drive.google.com/drive/u/0/folders/1tLUf1imnBuJWPdOS7OmhbhKXznnyIYs-](<https://drive.google.com/drive/u/0/folders/1tLUf1imnBuJWPdOS7OmhbhKXznnyIYs->)\n\n# Sammeln…\n\n[https://perspective-daily.de/article/3098-radikal-emotional-warum-alle-immer-gleich-auf-180-sind/WPiqsKW0](<https://perspective-daily.de/article/3098-radikal-emotional-warum-alle-immer-gleich-auf-180-sind/WPiqsKW0>)\n\n→ Unser Geist - veränderbar - 3 Ebenen: Global, Gesellschaft, Indivduum\n\n<> Metzinger: unser träger Geist liegt uns im Weg\n\nUnd auch:\n\n[https://perspective-daily.de/article/3097-du-brauchst-ein-wenig-klimahoffnung-hier-kommt-sie/gtajdPWI](<https://perspective-daily.de/article/3097-du-brauchst-ein-wenig-klimahoffnung-hier-kommt-sie/gtajdPWI>)\n\nTrend-Umkehr - von 3,7 Grad zu 2,7 / 2,1\n\nVgl. auch [https://perspective-daily.de/article/3188-die-wenigsten-wissen-die-pro-kopf-emissionen-fallen-seit-ueber-10-jahren/ASIQ6Dpq](<https://perspective-daily.de/article/3188-die-wenigsten-wissen-die-pro-kopf-emissionen-fallen-seit-ueber-10-jahren/ASIQ6Dpq>)\n\n<> \n\n[https://youtu.be/4S9sDyooxf4?si=5mg4H42j2677vhMr](<https://youtu.be/4S9sDyooxf4?si=5mg4H42j2677vhMr>)\n\nund auch: die **letzten Jahre die meisten Emissionen**\n\nWas stimmt denn nun?\n\n---\n\nComing Wave 87 / 99 - neue Technologie - weniger CO2\n\nVs\n\nUlrike Herrmann \n\n# Hineinschreiben\n\n“Weltuntergang” bezeichnet den “Untergang” der “Welt”. Diese banale Feststellung führt sogleich vor Augen, dass Unklarheit in Bezug darauf herrscht, was mit “Welt” gemeint ist. Assoziiert ist meist ein apokalyptischer Horizont von verwüstetem Planet und ausgerotteter oder stark dezimierter Menschheit. Es kann aber auch eine Welt gemeint sein, die den meisten einfach “nur” katastrophale Lebensumstände bietet. Mit dieser letzten Perspektive gerät man in die Nähe solcher Szenarien, die unter der Bezeichnung “Kollaps” verhandelt werden: der Zusammenbruch einer Ordnung, die den meisten Menschen (zumindest in Bezug auf bestimmte zivilisatorische Einheiten, Regionen oder Staaten) erschwinglichen Zugang zu lebenswichtigen Infrastrukturen ermöglicht hat. Wenn eine solche Ordnung in Gefahr gerät, kann das ebenso als “Weltuntergang” erfahren werden. Und eine solche Perspektive ruft - im Gegensatz zur drastischen Extremvariante einer fast religiös-reinigenden Apokalypse - einige Tendenzen ins Blickfeld, die bereits jetzt zu beobachten sind, und die in die Frage eines drohenden Weltuntergangs mit hineinspielen:\n\n- die Verschärfung der Klimakrise\n\n- die Vergrößerung der Schere zwischen Arm und Reich\n\n- die Aushöhlung des gesellschaftlichen Zusammenhalts und der Vertrauensverlust von politischen und wissenschaftlichen Institutionen\n\n- die Neujustierung einer geopolitischen Ordnung mitsamt der Gefahr von neuen Kriegen\n\nDiese Tendenzen verstärken sich zum Teil gegenseitig: der Arm-Reich-Gegensatz gefährdet den Zusammenhalt und das Gemeinschaftsgefühl, was zudem - verstärkt durch Populismus - den Vertrauensverlust in Institutionen vorantreibt. Die Klimakrise - inklusive der dadurch hervorgerufenen Migrationsströme - übt zusätzlichen Druck auf Gesellschaften auf. Und die Militarisierung der geopolitischen Sphäre zieht Staatsausgaben ab, die für globale Kooperation im Bereich Armutsbekämpfung, Gesundheit, Migration und Klima fehlen.\n\nAll das schwächt eine Ordnung, die - zum Teil - gesellschaftliche Stabilität und Versorgung gewährleisten konnte. Allerdings oftmals aufgebaut auf eine Externalisierung von Kosten, inklusiver einer Ausbeutung von Ressourcen und Arbeitskraft außerhalb.\n\nDer letzte Punkt, im Grunde eine Kritik an der kapitalistisch-extraktivistischen Wachstumslogik, bietet sogleich den Ansatzpunkt für eine Relativierung:\n\n- War die “Ordnung” bisher nicht einfach nur “unsere” Ordnung, d.h. die eines westlich-liberalen Bündnisses, welches sich eigene Vorteile zu sichern wusste?\n\nDenkt man dies weiter, so treten jede Menge neue “Ordnungen” und “Zivilisations”-Zuwächse in den Blick: eine Emanzipation afrikanischer Staaten, auch mithilfe chinesischer Finanzmittel, das Erstarken der chinesischen und auch indischen Wirtschaft. Die Etablierung alternativer (dollar-unabhängiger) Finanzierungs- und Handelsnetzwerke, die sich um ein neues Machtdreieck Russland-Iran-China spinnen. \n\nEntsteht dadurch eine neue Welt, die nur “für uns” Nachteile bietet?\n\nDann wäre die Rede vom Weltuntergang egozentrisch und von Selbstmitleid durchtränkt.\n\nOder gibt es doch objektive universale Tendenzen eines globalen Zivilisations-Verlusts, der sich in den oben skizzierten Entwicklungen dingfest machen lässt?\n\nMit der zusätzlichen Annahme, dass sich nur Verschiebungen abzeichnen, die aber das grundlegende Modell der kapitalistischen Ausbeutung nicht in Frage stellen, sondern stattdessen sogar durch da Bekenntnis zum Autoritarismus die “unangenehmen” Seiten des Modells noch verstärken.\n\nSo lässt sich die Frage dann zuspitzen auf die Konfrontation zwischen\n\n- Autoritarismus und Demokratie\n\nmit unhinterfragtem Festhalten am Kapitalismus, denn hier zeichnet sich bis jetzt keine wirkmächtige Alternative am Horizont der weltpolitischen Möglichkeiten ab.\n\nHat also die Demokratie mit Berufung auf individuelle Freiheit und Menschenrechte, sowie der Erschaffung von globalen Institutionen, einen ideellen Vorteil, der vielleicht hinter der Heuchelei des Westens praktisch verschwunden ist, aber dennoch der letzte Ansatzpunkt für Hoffnung bleibt?\n\nOder bietet das autoritative Modell zusätzliche Ansatzpunkte, die Schwachpunkte des “westlichen” Modells kompensieren könnten?\n\n- eine Ausrichtung an gesellschaftlichem Wohlstand, anstelle von individuellem\n\n- eine stärkere In-Pflicht-Nahme des bürgerlichen Teilnehmers\n\n- eine wirkmächtigere Mobilisierung von gesellschaftlichen Kräften\n\n- ein Ausbau staatlicher Investitionen und Lenkung\n\nWäre die letzte Hoffnung der Menschheit nicht evtl eine Verschmelzung der beiden Horizonte, d.h. ein demokratischer kooperativer Entscheidungsprozess, der kommunistische Perspektiven integriert?\n\n# Hoffnung\n\n- Hoffnung hat auch einen Inhalt\n\n- Wenn der Inhalt sich verschlechtert, verringert sich die Hoffnung\n\n- Hoffnung kann insofern obsolet werden",
+      "tags": [
+        "Welt"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "081e2940-5d36-4eff-8d59-f3425c108565",
+          "20e0b395-a2ae-80e3-afdb-ea715df77116"
+        ],
+        "Fragen": [
+          "9832e65d-ba75-4282-b6fb-42580af19691"
+        ],
+        "PRO-Argumentationen": [
+          "62ff2475-0102-4e15-b6c8-f70c559e9a4f",
+          "1180b395-a2ae-80b1-8502-ea30c75ffa91",
+          "1180b395-a2ae-80a0-99a5-cc07ba29a786",
+          "20e0b395-a2ae-8020-8a8b-fdc1ef62e8c6"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "e0089fb0-f4dd-43df-ad36-e421da61f84b",
+      "title": "Der Mensch ist gut",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-ist-gut-e0089fb0f4dd43dfad36e421da61f84b",
+      "content": "",
+      "tags": [
+        "Identität",
+        "Ethik"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "e7ad0cde-7289-4bb8-a462-226be69f9bbf"
+        ],
+        "Fragen": [
+          "ea6fb848-2941-441f-b0aa-5edb2bb2127b"
+        ],
+        "PRO-Argumentationen": [
+          "b6c1a50e-e6bd-4933-84df-883f89adcedc"
+        ],
+        "Werke": []
+      }
+    },
+    {
+      "id": "8897563d-40e3-43a3-b4ae-c01706c6329f",
+      "title": "Gott existiert.",
+      "notionUrl": "https://app.notion.com/p/Gott-existiert-8897563d40e343a3b4aec01706c6329f",
+      "content": "*Hier *müssen dann Argumentationen hinzugefügt werden, mit Verweis auf ein Werk oder Buch, z.B. \n\n- [https://www.notion.so/Divination-and-Theurgy-in-Neoplatonism-b50e942cd5634a4297580f8cf3bf4254?pvs=4](<https://www.notion.so/Divination-and-Theurgy-in-Neoplatonism-b50e942cd5634a4297580f8cf3bf4254>) \n\n- [https://www.notion.so/Yijing-51fefd179a3f4c8883be4404ae3f2bcc?pvs=4](<https://www.notion.so/Yijing-51fefd179a3f4c8883be4404ae3f2bcc>) \n\nGeht das auch schöner?\n\n[Divination and Theurgy in Neoplatonism](<https://app.notion.com/p/b50e942cd5634a4297580f8cf3bf4254>) \n\nJa, → [https://www.notion.so/de-de/help/create-links-and-backlinks](<https://www.notion.so/de-de/help/create-links-and-backlinks>) \n\nAber das ist irgendwie nicht sauber, → Besser eigene Tabelle: [Argumentationen](<https://app.notion.com/p/83d770252ca3479297397e1361e10aa0>) ",
+      "tags": [
+        "Ontologie",
+        "Religion"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [],
+        "Fragen": [
+          "035f9e76-e697-4efa-b0f9-46e57afda0a6"
+        ],
+        "PRO-Argumentationen": [],
+        "Werke": []
+      }
+    },
+    {
+      "id": "95d8b82b-f83a-44f5-a7c9-8a22c171429a",
+      "title": "Die Seele ist unsterblich.",
+      "notionUrl": "https://app.notion.com/p/Die-Seele-ist-unsterblich-95d8b82bf83a44f5a7c98a22c171429a",
+      "content": "",
+      "tags": [
+        "Identität",
+        "Religion",
+        "Spiritualität"
+      ],
+      "relations": {
+        "Creative Content (Web)": [
+          "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b"
+        ],
+        "CONTRA-Argumentationen": [
+          "10e0b395-a2ae-80c6-9b07-e1cf973ba570"
+        ],
+        "Fragen": [
+          "3b3d9f58-2c1f-4131-bce3-38262a4cc091",
+          "9832e65d-ba75-4282-b6fb-42580af19691",
+          "035f9e76-e697-4efa-b0f9-46e57afda0a6"
+        ],
+        "PRO-Argumentationen": [],
+        "Werke": []
+      }
+    },
+    {
+      "id": "f02b5ae4-8a0f-4ed3-a011-90795861cab5",
+      "title": "Der Mensch hat einen freien Willen.",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-hat-einen-freien-Willen-f02b5ae48a0f4ed3a01190795861cab5",
+      "content": "# Einfinden\n\n[“Wenn einer z. B. ein Bild malen will, so wird man an ihm alle Haltungen wahrnehmen können, die zu einem Menschen gehören, der ein solches Ziel vor Augen hat. Er wird alle dazugehörigen Schritte mit unbedingter Konsequenz machen, wie wenn ein Naturgesetz vorläge. Muß er aber dieses Bild malen?”](<https://app.notion.com/p/55f6b39d26c844de8827da1ea74d655d#0814695e95564bd8b4110abdf780b8f7>) \n\n- Mensch macht sich seine Gesetze - Bsp: Bild malen",
+      "tags": [
+        "Erkenntnistheorie"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "CONTRA-Argumentationen": [
+          "1190b395-a2ae-80c9-a9a1-d130c63a95b1",
+          "1190b395-a2ae-804d-b02a-c8039bb91818"
+        ],
+        "Fragen": [
+          "3b3d9f58-2c1f-4131-bce3-38262a4cc091",
+          "ea6fb848-2941-441f-b0aa-5edb2bb2127b",
+          "035f9e76-e697-4efa-b0f9-46e57afda0a6"
+        ],
+        "PRO-Argumentationen": [],
+        "Werke": []
+      }
+    }
+  ],
+  "arguments": [
+    {
+      "id": "2e70b395-a2ae-80c5-8f9b-cb9e16da93d2",
+      "title": "Zeit ist nicht objektiv, sondern relativ zum Beobachter",
+      "notionUrl": "https://app.notion.com/p/Zeit-ist-nicht-objektiv-sondern-relativ-zum-Beobachter-2e70b395a2ae80c58f9bcb9e16da93d2",
+      "content": "But meanwhile **Einstein** has come along and thrown a spanner in the clockworks by proving with his **equations** that \n\n- **time** is neither objective nor absolute. \n\n- Instead it’s relative to the **individual observer,** \nwho is only able to experience time within his own particular **frame of reference**.\n\nWyss, Phoebe. Inside the Cosmic Mind: Archetypal Astrology and the New Cosmology (English Edition) (p. 29). (Function). Kindle Edition.\n\nauch:\n\nThe physicist David Peat, for example, points out that **we never perceive time as such**. It’s more like a **concept** we **derive from our experience of change** happening in the world around us.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "87049783-05ec-4a10-87d0-08c07e4d0988"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "20e0b395-a2ae-8001-a7f2-c85acc7311c7"
+        ],
+        "📕 Bücher - Liste": [
+          "2e60b395-a2ae-80b7-bf57-dd9df0000809"
+        ]
+      }
+    },
+    {
+      "id": "20e0b395-a2ae-8020-8a8b-fdc1ef62e8c6",
+      "title": "Technik macht die Menschen nicht moralischer",
+      "notionUrl": "https://app.notion.com/p/Technik-macht-die-Menschen-nicht-moralischer-20e0b395a2ae80208a8bfdc1ef62e8c6",
+      "content": "I am not blindly optimistic about our chances of designing the technosphere in a way that will save us. A better way to think about what I’m up to in this book is that I’m taking a realistic view of where we actually are. In very broad strokes only two courses of action are open to us. We can either refuse or accept the invitation to design the technosphere intentionally and ethically. Thanks in large part to anthropogenic climate change, comprehensive, metabolic design is already here. Taking the first course—refusal—will therefore not grant us access to, or allow us somehow to recover, a non-technosphere. It will only allow the accidental features of the megastructure to proliferate—making it less beautiful, less heterogeneous, less sustainable, apt to generate benefits and burdens that are less equitably distributed and so on. Anyway, amid all the prophecies of doom besieging us these days, is a shot of optimism such a bad thing? I talk quite often to engineers about climate change. I like doing this because they are usually pretty upbeat people, and I really need the occasional infusion of optimism about this issue. But generally speaking they are also, I must say, quite **naïve** about the dimension of this issue that has to do with values. To return to a distinction discussed in Chapter 3, with a few exceptions professional engineers tend to assume that **technological progress always leads to moral progress.** The latter will somehow take care of itself so long as all the right tools are in place. As we’ve seen, **there’s no good reason to think this way.** We have to fight to make sure it happens.\n\nWilliston, Byron. Philosophy and the Climate Crisis: How the Past Can Save the Present (Routledge Environmental Ethics) (English Edition) (pp. 127-128). (Function). Kindle Edition.\n\nVgl [Wir können die Technoshpäre gestalten](<https://app.notion.com/p/20e0b395a2ae80e3afdbea715df77116>) ",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "20e0b395-a2ae-80e3-afdb-ea715df77116",
+      "title": "Wir können die Technoshpäre gestalten",
+      "notionUrl": "https://app.notion.com/p/Wir-k-nnen-die-Technoshp-re-gestalten-20e0b395a2ae80e3afdbea715df77116",
+      "content": "I am not blindly optimistic about our chances of designing the technosphere in a way that will save us. A better way to think about what I’m up to in this book is that I’m taking a realistic view of where we actually are. In very broad strokes only two courses of action are open to us. We can either refuse or accept the invitation to design the **technosphere intentionally and ethically.** Thanks in large part to anthropogenic climate change, comprehensive, metabolic design is already here. Taking the first course—refusal—will therefore not grant us access to, or allow us somehow to recover, a non-technosphere. It will only allow the accidental features of the megastructure to proliferate—making it less beautiful, less heterogeneous, less sustainable, apt to generate benefits and burdens that are less equitably distributed and so on. Anyway, amid all the prophecies of doom besieging us these days, is a shot of **optimism** such a bad thing? I talk quite often to **engineers** about climate change. I like doing this because they are usually pretty upbeat people, and I really need the occasional infusion of optimism about this issue. But generally speaking they are also, I must say, quite naïve about the dimension of this issue that has to do with values. To return to a distinction discussed in Chapter 3, with a few exceptions professional engineers tend to assume that technological progress always leads to moral progress. The latter will somehow take care of itself so long as all the right tools are in place. As we’ve seen, there’s no good reason to think this way. We have to fight to make sure it happens.\n\nWilliston, Byron. Philosophy and the Climate Crisis: How the Past Can Save the Present (Routledge Environmental Ethics) (English Edition) (pp. 127-128). (Function). Kindle Edition.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "20e0b395-a2ae-804d-b569-fd7631887c71",
+      "title": "reject anthropocentic views",
+      "notionUrl": "https://app.notion.com/p/reject-anthropocentic-views-20e0b395a2ae804db569fd7631887c71",
+      "content": "Thus, on the basis of contemporary cosmic science, we reject anthropocentric views of the cosmos. We take it as settled that the universe is unimaginably large and old, and in constant, tumultuous, evolutionary change; that human history occupies a tiny temporal slice of universal history and is confined to a small planet of an unremarkable star on the inner edge of one arm of what is in all probability an unremarkable spiral galaxy. There is no evidence that our galaxy, planet, or species is central to any cosmic process;\n\nBecker, Lawrence C.. A New Stoicism: Revised Edition (English Edition) (p. 11). (Function). Kindle Edition.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "20e0b395-a2ae-8001-a7f2-c85acc7311c7"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "20e0b395-a2ae-808d-8ce2-e5f96d9ee84a",
+      "title": "the human universe",
+      "notionUrl": "https://app.notion.com/p/the-human-universe-20e0b395a2ae808d8ce2e5f96d9ee84a",
+      "content": "A conscious universe responds to how we think and feel. It gains its shape, color, sound, and texture from us. Therefore, we feel the best name for it is the human universe, and it is the real universe, the only one we have.\n\nChopra, Deepak; Kafatos, Menas. You Are the Universe: Discovering Your Cosmic Self and Why It Matters (English Edition) (p. 4). (Function). Kindle Edition.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "20e0b395-a2ae-8001-a7f2-c85acc7311c7"
+        ],
+        "📕 Bücher - Liste": [
+          "2ce0b395-a2ae-80d6-9290-d55f79088a22"
+        ]
+      }
+    },
+    {
+      "id": "1b50b395-a2ae-8097-8df3-cff41d525d29",
+      "title": "Kapital muss von Staat befreit werden",
+      "notionUrl": "https://app.notion.com/p/Kapital-muss-von-Staat-befreit-werden-1b50b395a2ae80978df3cff41d525d29",
+      "content": "Die Weiterentwicklung des Kapitalismus besteht darin, das Kapital von Staat und Demokratie zu befreien",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "11a0b395-a2ae-8040-866f-e053a34ed900"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": [
+          "1b50b395-a2ae-8050-80bc-e93f6f23869b"
+        ]
+      }
+    },
+    {
+      "id": "1b40b395-a2ae-8095-8117-f2f52aa0d95e",
+      "title": "Es gibt keine ethischen Dilemmata",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-keine-ethischen-Dilemmata-1b40b395a2ae80958117f2f52aa0d95e",
+      "content": "**Markus Gabriel:**\n\nGäbe es ethische Dilemmata, müsste ich etwas und sein Gegenteil tun. Das kann keiner. Also gibt es keine ethischen Dilemmata.\n\nzuvor:\n\nEthische Dilemmata kann es, logisch gesehen, nicht geben, außer Sie geben den Satz vom zu vermeidenden Widerspruch auf. Dass wir über ethische Fragen streiten, liegt daran, dass wir noch nicht herausgefunden haben, was die Tatsachen sind.\n\n…\n\nDie Algebra der Normativität besteht darin, dass wir die moralischen Tatsachen mit den nichtmoralischen Tatsachen kombinieren. Einige moralische Fragen sind heute unbeantwortbar, weil wir nicht genug wissen. \n\n[https://www.philomag.de/artikel/karl-lauterbach-mir-ist-es-lieber-dass-ein-kind-eine-zeit-lang-unter-der-situation-leidet](<https://www.philomag.de/artikel/karl-lauterbach-mir-ist-es-lieber-dass-ein-kind-eine-zeit-lang-unter-der-situation-leidet>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1860b395-a2ae-8028-8962-ca4af5ae1315",
+      "title": "Ein (erwachsener) Mann wird man durch Surplus-Value",
+      "notionUrl": "https://app.notion.com/p/Ein-erwachsener-Mann-wird-man-durch-Surplus-Value-1860b395a2ae80288962ca4af5ae1315",
+      "content": "Professor Scott Galloway, darüber, was er seinen Kindern rät\n\n*I do talk to them about the concept of ****surplus value****. I'm like, you're ****takers**** right now. You know, the UK school system, which is amazing, is investing a lot in you, and you're giving almost nothing back. Me and your mother are loving you a lot more than you're loving us. You're just taking resources everywhere. You're a net negative. And you're crossing a manhood as in sex or some religious ceremony. You're crossing a manhood is when you start ****creating surplus value****. *\n\n[https://youtu.be/qpBnYB0I6_0?si=vARwzevp_pJYLTfn&t=5850](<https://youtu.be/qpBnYB0I6_0?si=vARwzevp_pJYLTfn&t=5850>)\n\n(kommt davor)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "12d0b395-a2ae-80aa-9f84-f9fb16a2bd5b"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1860b395-a2ae-8058-a0fa-c036fec1cea3",
+      "title": "(Grüner) Wandel basiert auf Wohlstand",
+      "notionUrl": "https://app.notion.com/p/Gr-ner-Wandel-basiert-auf-Wohlstand-1860b395a2ae8058a0fac036fec1cea3",
+      "content": "Konstantin Kisin:\n\nAnd guess what, when people are **prosperous**, that's when they actually start being **responsible** about pollution, about throwing away things they don't need. And also, when you have **money**, that's when you can invest money in scientific research, which allows you to find cleaner, better forms of energy. That's what we should be doing. We should be making sure that we generate as much **wealth for our fellow citizens** as possible because a lot of people are struggling. And I think it's deeply, deeply immoral to impoverish already poor pensioners in this country and to prevent businesses from hiring people and giving them jobs and opportunities, including the young men that Scott is talking about, because we are saving the planet and we're trying to keep little Greta happy. We're not doing any of that. We're not successful in that. We should stop pretending, and we should do what Donald **Trump** said he plans to do, which is drill, baby, drill. We shouldn't.\n\n[https://youtu.be/qpBnYB0I6_0?si=PK4eBV3NO2wSElnG&t=5393](<https://youtu.be/qpBnYB0I6_0?si=PK4eBV3NO2wSElnG&t=5393>)\n\n(kommt davor)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1180b395-a2ae-8033-b046-eba88eff8407"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "1190b395-a2ae-8050-85f5-da76773b51ea",
+          "12d0b395-a2ae-80aa-9f84-f9fb16a2bd5b"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1320b395-a2ae-804c-b844-dc5b095011fb",
+      "title": "Das soziale Geschlecht (gender) leitet sich nicht aus der Biologie ab (sex)",
+      "notionUrl": "https://app.notion.com/p/Das-soziale-Geschlecht-gender-leitet-sich-nicht-aus-der-Biologie-ab-sex-1320b395a2ae804cb844dc5b095011fb",
+      "content": "Um in Klischees zu sprechen: Frauen sollen harmoniebedürftig, emotional und fürsorglich sein, Männer stark, rational und pragmatisch. Doch gibt es weder Harmonie- noch Pragmatismus-Gene – warum also schreiben wir Menschen bestimmte Eigenschaften und Aufgaben aufgrund ihrer biologischen Geschlechtsmerkmale zu?\n\nJene Geschlechterrollen bezeichnet Rubin als **soziale Zwangsjacken**, in denen wir eingesperrt und unnatürlich leben. Darum wird es Zeit, sex (biologisches Geschlecht) und gender (soziales Geschlecht) endgültig voneinander zu trennen. Eben aufgrund der Konstruiertheit von Gender und den damit einhergehenden Rollenbildern sollten wir uns als Gesellschaft dieser ermächtigen. Wir haben die Freiheit, unser Repertoire an Geschlechternormen zu erweitern und weniger eingesperrt zu leben, also sollten wir sie auch nutzen. Das Selbstbestimmungsgesetz bedeutet genau das: Unsere Identitäten gründen sich nicht auf biologischen Merkmalen, also haben wir die Freiheit, uns (ein Stück weit) der sozialen Zwangsjacke zu entledigen und selbst zu bestimmen, was wir anziehen wollen.\n\n[https://www.philomag.de/artikel/zwangsjacke-gender](<https://www.philomag.de/artikel/zwangsjacke-gender>)\n\n[https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0](<https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1320b395-a2ae-80ea-a142-d81b877e15b8"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1320b395-a2ae-8073-bc6c-ec7a959d4a56",
+      "title": "Fortpflanzungsbiologie zeigt Geschlechter",
+      "notionUrl": "https://app.notion.com/p/Fortpflanzungsbiologie-zeigt-Geschlechter-1320b395a2ae8073bc6cec7a959d4a56",
+      "content": "Ja, in der Biologie gibt es die Konzepte von Geschlecht und Sexualität, die typischerweise in männlich und weiblich unterschieden werden. Diese Unterscheidung basiert auf der Fortpflanzungsbiologie, insbesondere auf der Art der **Gameten**, die produziert werden: Männliche Organismen produzieren in der Regel kleinere, bewegliche Gameten (**Spermien**), während weibliche Organismen größere, unbewegliche Gameten (**Eizellen**) produzieren.\n\nBiologisches Geschlecht wird in der Regel durch eine Kombination von Chromosomen, Hormonen, primären und sekundären Geschlechtsmerkmalen bestimmt. Zum Beispiel haben Menschen typischerweise XX- oder XY-Chromosomen, was häufig mit weiblichen bzw. männlichen Merkmalen assoziiert ist.\n\n(Chat GPT auf die Frage, ob es biologische Geschlechter gibt)\n\n[https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0](<https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "1320b395-a2ae-80ea-a142-d81b877e15b8"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1320b395-a2ae-8082-a0e0-d766101db55b",
+      "title": "Psyche und Körper sind spektral miteinander verwoben - es kann Inkongruenzen geben",
+      "notionUrl": "https://app.notion.com/p/Psyche-und-K-rper-sind-spektral-miteinander-verwoben-es-kann-Inkongruenzen-geben-1320b395a2ae8082a0e0d766101db55b",
+      "content": "**Meine Frage**\n\nGeschlechtsdysphorie. Letzteres bezeichnet das Gefühl der Inkongruenz zwischen der Geschlechtsidentität, die einem Menschen bei der Geburt zugeordnet wurde und jener, mit der sich dieser Mensch identifiziert.\n\nWie kommt es dazu?\nHeißt das, dass die Biologie einem Menschen ein anderes Geschlecht \"zugewiesen\" hat als seine Psyche?\n\n**Chat GPT AW (u.a.):**\n\nWenn man davon spricht, dass die „Biologie“ einem Menschen ein anderes Geschlecht „zugewiesen“ hat als die Psyche, ist das eine Vereinfachung. Biologie und Psyche sind eng miteinander verbunden, aber nicht immer im Einklang. Geschlechtsidentität ist ein inneres Gefühl des Selbst, das sich auf das **Bewusstsein** bezieht, männlich, weiblich, beides oder etwas anderes zu sein. Dieses Bewusstsein kann unabhängig von den äußeren körperlichen Geschlechtsmerkmalen existieren.\n\nDie **Psyche** ist kein separater Teil des Körpers, sondern ein Produkt des Gehirns, das ebenfalls biologisch ist. Daher könnte man sagen, dass die Biologie des Gehirns und die Biologie des Körpers in einigen Fällen nicht übereinstimmen. Diese Diskrepanz zeigt, dass Geschlecht nicht nur durch äußere Geschlechtsmerkmale definiert wird, sondern auch durch tiefere neurobiologische Prozesse, die unser Empfinden und unsere Identität beeinflussen.\n\n[https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0](<https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1320b395-a2ae-80ea-a142-d81b877e15b8"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1320b395-a2ae-807a-a91b-e7c90c40b2dc",
+      "title": "Trans-Identität ist nicht ausgesucht, sondern Identität",
+      "notionUrl": "https://app.notion.com/p/Trans-Identit-t-ist-nicht-ausgesucht-sondern-Identit-t-1320b395a2ae807aa91be7c90c40b2dc",
+      "content": "Da auch Minderjährigen die Änderung des Namens- und Geschlechtseintrages erleichtert werden soll, besteht eine andere Angst darin, dass es bei Kindern und Jugendlichen eher ein Gefühl der Haltlosigkeit als der Freiheit erzeugen würde, wenn man sie vor die „Wahl“ stellt, ob sie eine Frau, ein Mann oder non-binär sein wollen. Wie bereits angedeutet, liegt hier der **Fehler in der Annahme**, transidente und non-binäre Menschen würden sich aussuchen, einem anderen Geschlecht als dem anzugehören, das ihnen bei der Geburt zugeschrieben wurde. \n\nEin trans Mann sucht sich nicht aus, ein Mann zu sein, sondern er *ist* ein Mann. Ebenso wenig suchen sich cis Menschen ihr Geschlecht aus.\n\n[https://www.philomag.de/artikel/zwangsjacke-gender](<https://www.philomag.de/artikel/zwangsjacke-gender>)\n\n[https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0](<https://docs.google.com/document/d/1YKLL0BdpczsldxheEgVD1LC6vyNqYDBW1NPVVWBCeos/edit?tab=t.0>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1320b395-a2ae-80ea-a142-d81b877e15b8"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "12d0b395-a2ae-8063-93fd-df0c31af61aa",
+      "title": "Preise allein regulieren nicht - es braucht einen Rahmen (Subvention, Kostenbremsen)",
+      "notionUrl": "https://app.notion.com/p/Preise-allein-regulieren-nicht-es-braucht-einen-Rahmen-Subvention-Kostenbremsen-12d0b395a2ae806393fddf0c31af61aa",
+      "content": "Die Frage ist, wie wir eine Wirtschaft transformieren, wenn wir klimaneutral werden müssen. Hier gibt es **2 Ansätze**. \n\n- Der einfache ökonomische Ansatz, über den ich mich auch schon vor der Krise geärgert habe und den fast alle Ökonomen vertreten, lautet: CO2-Preis plus Entlastung durch Klimageld. Der Staat greift ein, aber nur indem er klimaschädliches Verhalten teurer macht. Alles andere lässt man so. Alles andere überlässt man dem Markt, Menschen und Unternehmen müssen sich anpassen.\n\nGenau diese Theorie wurde meiner Meinung nach während der Energiekrise getestet. Denn die Energiekrise war ja eigentlich ein riesiger CO2-Preisschock. Fossile Energie und Erdgas wurden sehr viel teurer. Das hat also ähnlich funktioniert wie ein hoher CO2-Preis, der noch mal auf den bereits existierenden CO2-Preis aufgeschlagen wurde. Auch diese Klimaökonomen stellen sich vor, dass die Anpassung schnell und schmerzlos vorangeht. Genau das ist aber nicht passiert.\n\n**Das ist der eine Ansatz, was ist der andere?**\n\n- Tom Krebs: Jetzt komme ich wieder zur **Industriepolitik**. Wir wollen, dass die Industrie hierbleibt, weil sie produktiv ist und gut bezahlte Jobs schafft. Aber wir wollen einen Wandel hin zu einer CO2-neutralen Wirtschaft. Die Stahlindustrie muss also nachhaltigeren Stahl produzieren; die Feuerverzinkungsbranche, die diesen Stahl veredelt, muss strombasiert arbeiten statt fossil.\n\nEs gibt sehr viele Unsicherheiten hinsichtlich der zukünftigen Strom- und Wasserstoffpreise. Der Staat hat die Aufgabe, diese Unsicherheit zu reduzieren. Nicht nur indem er die Energieinfrastruktur ausbaut, sondern auch mit einer Strompreisbremse. Und weil die Investitionskosten anfänglich sehr hoch sind und weil wir in dieser Transformationsphase stecken, muss Industriepolitik speziell diese grünen Investitionen fördern.\n\nDer Inflation Reduction Act ist übrigens eine riesige Subventionsmaschine. Aber sie subventioniert nicht wild in irgendwelche Richtungen und sagt, der Markt solle es regeln, sondern in Richtung grüner Investitionen. Und es steht gegen das marktliberale FDP-Dogma, dass der Staat eben nicht Steuerkürzungen für alle beschließt, sondern Steuererleichterungen, gebunden an eine gewisse Investitionsart.\n\n[https://perspective-daily.de/article/3393-nach-diesem-interview-verstehst-du-die-wirtschaftskrise-und-wie-wir-da-wieder-rauskommen/8H9XyWIQ](<https://perspective-daily.de/article/3393-nach-diesem-interview-verstehst-du-die-wirtschaftskrise-und-wie-wir-da-wieder-rauskommen/8H9XyWIQ>)\n\n[https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.hgrrbx7u4unt](<https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.hgrrbx7u4unt>)\n\n[https://www.brainscape.com/l/dashboard/weltwissen-21619059/decks/14141567/cards/541564590/preview](<https://www.brainscape.com/l/dashboard/weltwissen-21619059/decks/14141567/cards/541564590/preview>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "12d0b395-a2ae-80aa-9f84-f9fb16a2bd5b"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "12d0b395-a2ae-80b8-84be-d84c2c078e76",
+      "title": "Der Staat muss investieren und Verunsicherung reduzieren",
+      "notionUrl": "https://app.notion.com/p/Der-Staat-muss-investieren-und-Verunsicherung-reduzieren-12d0b395a2ae80b884bed84c2c078e76",
+      "content": "- Das Nichterkennen der Krise,\n\n- keine echten **Preisbremsen**\n\n- und fehlende **Industriepolitik**,\n\ndas waren die 3 großen Themen, bei denen ich der Meinung bin, es gab ökonomische Fehlanalysen, die auf diesem einfachen Modell der Wirtschaft basierten. Und diese ökonomischen Fehlanalysen haben zu politischen Fehlentscheidungen geführt – mit schwerwiegenden Konsequenzen für uns alle.\n\n**2 Fehlanalysen**. Die erste war, dass viele Ökonomen mit einem ganz speziellen Blick auf die Energiekrise geschaut haben. Ich nenne ihn den marktfundamentalistischen Blick.\n\n- schnell Anpassung\n\n- bereits überstanden\n\nfrühzeitig die Energiekrise für beendet erklärten.\n\n2022 die höchsten **Reallohnverluste** der Nachkriegsgeschichte erlebt und 2023 wurden diese nicht durch Lohnerhöhungen aufgefangen\n\nAnders als in den USA ( Inflation Reduction Act, Anmerkung der Redaktion) hat die Bundesregierung kein **Investitionsprogramm** aufgelegt.\n\nIch habe damals, zusammen mit einigen anderen Ökonom:innen, ein großes Investitionspaket und eine Verlängerung einer verbesserten **Energiepreisbremse** über 2023 hinaus gefordert, aber die Mehrzahl der Ökonomen und die Bundesregierung waren dagegen, weil die Krise ja angeblich vorbei war.\n\nÖkonomen haben in ihren Modellen und Berechnungen angenommen, dass Unternehmen einfach vom Gaskessel zu einem strombasierten Heizkessel wechseln.\n\n- > hohe **Investitionen** nötig und der Zeitfaktor ist auch wichtig\n\nIm Sommer und Herbst 2022 gewinnt die AfD sehr stark an Zustimmung, von 10% auf 15%. Das hatte viel mit der Unsicherheit und der Diskussion zu tun, was im anstehenden Winter passieren soll. Bis September hatten sich die **Gaspreise** an der Börse mehr als verzehnfacht.\n\n[https://www.brainscape.com/l/dashboard/weltwissen-21619059/decks/14141567/cards/541560440/preview](<https://www.brainscape.com/l/dashboard/weltwissen-21619059/decks/14141567/cards/541560440/preview>)\n\n[https://perspective-daily.de/article/3393-nach-diesem-interview-verstehst-du-die-wirtschaftskrise-und-wie-wir-da-wieder-rauskommen/8H9XyWIQ](<https://perspective-daily.de/article/3393-nach-diesem-interview-verstehst-du-die-wirtschaftskrise-und-wie-wir-da-wieder-rauskommen/8H9XyWIQ>)\n\nSiehe auch\n\n[https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.m32e7xlksqxn](<https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.m32e7xlksqxn>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "12d0b395-a2ae-80ba-9950-e7b8678f2343",
+      "title": "Der Mensch ist innerlich zur Person hin organisiert - anders als die KI",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-ist-innerlich-zur-Person-hin-organisiert-anders-als-die-KI-12d0b395a2ae80ba9950e7b8678f2343",
+      "content": "[https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.io04f5eyj8xn](<https://docs.google.com/document/d/1sJ58LQLX3mf0OnaZ6Ck5W4-HqRGKKdRS-PqgSj-3rto/edit?tab=t.0#heading=h.io04f5eyj8xn>)\n\n- Chinese Room\n\n  - Übersetzer darin - Input > Dict > Output\n\nIDEE > selbst nicht wissen, operational\n\n<> dagegen: menschlicher Geist\n\n- Input ( Sinne ) > Neuronen - Muster > Output\n\nähnlich,\n\nABER:\n\n- kommen die Muster nicht von *uns *?\n\nWer ist “uns” / “wir” / “ich” ?\n\n- ICH >\n\n  - übergeordnete Instanz\n\n  - ES / ÜBER ICH\n\n  - aber auch: Neuronen, Körper, Nervensystem\n\n  - Software, Hardware\n\n  - Person\n\n→ Trait\n\nALSO:\n\n- der Mensch ist anders → da er von seiner Architektur auf ein Destillat (Person) zuläuft\n\n- der Computer hat stattdessen nur ein Interface, und keine innere teleologische Organisation",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "12d0b395-a2ae-8008-a01a-f48eb8d44911",
+      "title": "Mensch & Maschine sind stärker als Maschine",
+      "notionUrl": "https://app.notion.com/p/Mensch-Maschine-sind-st-rker-als-Maschine-12d0b395a2ae8008a01af48eb8d44911",
+      "content": "Cooperation between human and machine turns out to be a more potent strategy than the most powerful computer alone.\n\n*Bridle, James. New Dark Age: Technology and the End of the Future (English Edition) (S.186). Verso. Kindle-Version.*\n\n[Cooperation between human and machine turns out to be a more potent strategy than the most powerful computer alone.](<https://app.notion.com/p/95d08cfb41584f178c766ca9755c8f6e#12d0b395a2ae80918992c4fb48991af4>) \n\n→ am Bsp Schachcommputer Vs Mensch\n\n(Erfahrungswerte)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": [
+          "95d08cfb-4158-4f17-8c76-6ca9755c8f6e"
+        ]
+      }
+    },
+    {
+      "id": "11a0b395-a2ae-8006-9057-d66ab62aa955",
+      "title": "economic development is depending on freedom (famine)",
+      "notionUrl": "https://app.notion.com/p/economic-development-is-depending-on-freedom-famine-11a0b395a2ae80069057d66ab62aa955",
+      "content": "- economic development is depending on freedom\n→ there has never been a famine in a functioning democracy\n\n  - logic: famines are easy to prevent\n\n    - famines don’t affect the rulers\n\n    - → only way that cost of famine can be translated to them\n    is through democracy\n\n      - opposition, critic, free press\n      → pass on cost of famine\n\n[https://open.spotify.com/episode/1sv9DfgQxZAjtMYcvPd7hR?si=eb541b705bb0430e](<https://open.spotify.com/episode/1sv9DfgQxZAjtMYcvPd7hR?si=eb541b705bb0430e>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "11a0b395-a2ae-8040-866f-e053a34ed900"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "11a0b395-a2ae-80c6-941b-fe8fa9be9aa5",
+      "title": "Gute Risiko-Absicherung braucht Regierungsmacht",
+      "notionUrl": "https://app.notion.com/p/Gute-Risiko-Absicherung-braucht-Regierungsmacht-11a0b395a2ae80c6941bfe8fa9be9aa5",
+      "content": "“This is why you need good governanace”\n\n- → Szenario: \nRisiko von Kernkraft-Werken - Brennstab-Lagerung (Kühlung)\n- braucht Elektrizität\n\n  - Absicherung (ohne Abhängigkeit von Elektrizität) benötigt\n  ”etwas mehr Investition”\n  (im Vgl zum Risiko minimal)\n\n  - → Markt führt zu: nicht mehr ausgeben als Konkurrenz\n  → Staats-Räson: muss getan werden!\n\n[https://youtu.be/_cFu-b5lTMU?si=CTSFInbJRSDx5xF-&t=2266](<https://youtu.be/_cFu-b5lTMU?si=CTSFInbJRSDx5xF-&t=2266>)\n\n(etwas vorher)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "11a0b395-a2ae-8005-a89f-e97380d5d994",
+      "title": "Ich denke, also bin (nur) ich",
+      "notionUrl": "https://app.notion.com/p/Ich-denke-also-bin-nur-ich-11a0b395a2ae8005a89fe97380d5d994",
+      "content": "- Ich denke, also bin ich\n\n  - “maybe it works for him. He can prove *to himself *that he exists”\n\n  - “but why we should take his word for the fact that he exists”\n\n    - “if a computer said ‘I think, therefore I am’ - it doesn’t make it true”\n\n[https://youtu.be/_cFu-b5lTMU?si=DVq29tNdnxJWEELx&t=4080](<https://youtu.be/_cFu-b5lTMU?si=DVq29tNdnxJWEELx&t=4080>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "11a0b395-a2ae-80fa-8697-ed5e23f0708b"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1190b395-a2ae-804d-b02a-c8039bb91818",
+      "title": "Die Verletzlichkeit aller Körper schränkt die Freiheit ein",
+      "notionUrl": "https://app.notion.com/p/Die-Verletzlichkeit-aller-K-rper-schr-nkt-die-Freiheit-ein-1190b395a2ae804db02ac8039bb91818",
+      "content": "**Protest, der die eigenen Überzeugungen ins Zentrum stellt, wirft noch eine weitere Frage auf: Wird damit nicht jede Form des Ungehorsams rechtfertigbar?**\n\nEntscheidend ist: Was lässt sich vereinbaren mit dem demokratischen Rechtsstaat und was nicht? Unsere **Verfassung** verspricht die Freiheit von Freien und Gleichen. Ich denke, das bedeutet vor allem, dass wir gleichermaßen an der Gestaltung der Ordnung, an Angeboten für Verfassungsinterpretationen, teilhaben können. Ein zweiter, bereits angedeuteter Aspekt, in dem Gleichheit und Freiheit zum Tragen kommen, ist die Anerkennung der Verletzlichkeit aller Menschen und die gegenseitige Verantwortung, die sich daraus ergibt: Unsere Mittel des Protests dürfen nur gewaltlos sein, denn ich kann nicht Gewalt gegenüber jemandem ausüben und ihn gleichzeitig als gleich anerkennen.\n\n**Beansprucht nicht jeder heutzutage, für Freiheit und Gleichheit einzustehen? ****Gegner von Schwangerschaftsabbrüchen ****beispielsweise argumentieren, dass sie die Rechte der ungeborenen Kinder verteidigen. Ein Ansatz, der dem von ****Klimaaktivisten****, die reklamieren, für Bäume oder zukünftige Generationen zu sprechen, nicht unähnlich ist …**\n\nSie haben recht. Deswegen widerspreche ich radikaldemokratischen Positionen, die sagen, Freiheit und Gleichheit müssen absolut interpretationsoffen bleiben. Wenn wir hingegen, wie ich vorschlage, die Verletzlichkeit aller Körper als Referenz nehmen, dann ergeben sich daraus klare **Kriterien** dafür, was **legitimer Protest** ist. Es kommt nicht nur auf die Ziele, sondern auch auf die **Mittel** an. Zum Beispiel beim Schwangerschaftsabbruch: Die Kritik daran ist an sich nicht illegitim. Was aber mit Freiheit und Gleichheit nicht vereinbar ist, sind Gehsteigbelästigung vor den Beratungsstellen, die Schwangere ins Visier nehmen, um den eigenen Protest voranzubringen. Klimaaktivisten machen es genau andersherum: Sie kleben sich selbst auf die Straße. Anstatt die Verletzlichkeit der anderen Person auszunutzen, setzen sie ihre eigene Verletzlichkeit ein.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1190b395-a2ae-8050-85f5-da76773b51ea",
+          "f02b5ae4-8a0f-4ed3-a011-90795861cab5"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1190b395-a2ae-80c9-a9a1-d130c63a95b1",
+      "title": "Kollektive Freiheit ist nicht die Summe von individuellen Freiheiten",
+      "notionUrl": "https://app.notion.com/p/Kollektive-Freiheit-ist-nicht-die-Summe-von-individuellen-Freiheiten-1190b395a2ae80c9a9a1d130c63a95b1",
+      "content": "Kollektive Freiheit ist nicht die Summe von individuellen Freiheiten\n\n- Unser Kopf (Denken) ist eine gemeinschaftliche Veranstaltung\n→ es gibt keine akkurate Vorstellung davon, wo Freiheit beginnt und endet (<> Körper-Vorstellung)\n\n- → Freiheit beginnt und endet nicht bei uns (Individuum - Körper)\n→ Freiheit muss (von vornherein) in Interaktion mit anderen konzipiert werden (Spielräume)\n\n- → Kollektive Freiheit ist nicht die Summe von individuellen Freiheiten\n\n  - es kann sogar andersrum sein:\n  Individuelle Freiheit entsteht aus kollektiver Freiheit\n\n**Herr Möllers, Sie widmen sich in Ihrem Buch „Freiheitsgrade“ dem Ineinandergreifen von individueller und kollektiver Freiheit ausführlich. Was meint denn kollektive Freiheit eigentlich genau?**\n\n**Möllers:** Ich habe den Verdacht, dass die Frage schon den Primat der individuellen Freiheit voraussetzt. Als sei die **kollektive Freiheit** von der **individuellen**, die man ja zu kennen meint, irgendwie **abgeleitet**. Wir sollten es uns aber nicht zu leicht machen. Dass wir zu wissen meinen, was individuelle Freiheit ist, hängt damit zusammen, dass wir einen **Körper** haben und die Abgrenzbarkeit dieses Körpers uns suggeriert, wo ein Anfang und ein Ende von Freiheit ist. Das funktioniert aber so nicht, weil zum Beispiel **alles, was wir denken**, **gar nicht unser eigenes Denken** ist, sondern vermittelt ist über andere. Deswegen ist unser Kopf schon eine vergemeinschaftete Veranstaltung. Und deswegen ist die Gegenüberstellung von individuell und kollektiv schon problematisch. Das heißt nicht, dass man über individuelle Freiheit nicht auch affirmativ nachdenken kann. Auch ein Körper ist ja nichts Triviales und dessen Abgrenzbarkeit und Integrität ist für alle Arten von Freiheitswahrnehmung von Bedeutung.\n\n**Wie genau gestaltet sich dann das Verhältnis?**\n\n**Möllers:** **Kollektive Freiheit ist nicht die Summe von individuellen Freiheiten**, gemeint sind Spielräume, die man nur in der Interaktion mit anderen haben kann. Individuelle Freiheit kann auch aus kollektiven Freiheiten entstehen, so wie Individualität immer bestimmte soziale Bedingungen hat.\n\n[https://kiosk.philomag.de/de/profiles/42d354f6c903-philosophie-magazin/editions/nr-6-2024/pages/page/12](<https://kiosk.philomag.de/de/profiles/42d354f6c903-philosophie-magazin/editions/nr-6-2024/pages/page/12>)\n\nPhilosophie Magazin 6-2024, S. 22f.",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1190b395-a2ae-8050-85f5-da76773b51ea",
+          "f02b5ae4-8a0f-4ed3-a011-90795861cab5"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1190b395-a2ae-803c-b031-fdf60857967c",
+      "title": "Israel hat kein Recht auf Selbstverteidigung",
+      "notionUrl": "https://app.notion.com/p/Israel-hat-kein-Recht-auf-Selbstverteidigung-1190b395a2ae803cb031fdf60857967c",
+      "content": "**Israel hat kein Recht auf Selbstverteidigung**\n(Artikel 51 UN Charta)\n\n- denn: das Recht gilt nicht für besetzte Gebiete\n\n- palästinensische Gebiete = territoriale Einheit,\nbesetzt - weil:\n\n  - Kontrolle Land-, See-, Luftgrenzen\n\n  - Beschränkung Personen- / Warenverkehr\n\n  - Ein- Ausfuhrsteuern\n\n  - militär. Kontrolle über Pufferzone\n\n[https://monde-diplomatique.de/!6033932](<https://monde-diplomatique.de/!6033932>)\n\nVgl auch\n\n[https://docs.google.com/document/d/1Q2KROfUuxq6hcuF0ibPLf\\_0mt-zlMgtazvj8CE297h0/edit](<https://docs.google.com/document/d/1Q2KROfUuxq6hcuF0ibPLf_0mt-zlMgtazvj8CE297h0/edit>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1180b395-a2ae-80a0-99a5-cc07ba29a786",
+      "title": "Die AI-Revolution entmachtet uns",
+      "notionUrl": "https://app.notion.com/p/Die-AI-Revolution-entmachtet-uns-1180b395a2ae80a099a5cc07ba29a786",
+      "content": "… und erschafft neue Entitäten / Agenten\n\n- **Die AI-Revolution ist anders**\n\n  - Vgl Industrielle Revolution / Drucktechnik\n  → Dampfmaschine, Druckerpresse\n  konnten selbst keine Ideen erzeugen,\n  und nicht selbst entscheiden, was gedruckt wird\n  → das blieb in den Händen der Menschheit\n  → also wurde damals die Menschheit mächtiger\n\n  - <> AI: kann uns Macht weg nehmen,\n  Algorithmen entscheiden,\n  und produzieren Inhalte\n  (AI = ”independent agent”)\n\n[https://youtu.be/UzOJiqN_DpM?si=52OBZV0mEAoEBHOF&t=1111](<https://youtu.be/UzOJiqN_DpM?si=52OBZV0mEAoEBHOF&t=1111>)\n\n(etwas vorher)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1180b395-a2ae-80b1-8502-ea30c75ffa91",
+      "title": "Wenige Männer verbrennen die Welt",
+      "notionUrl": "https://app.notion.com/p/Wenige-M-nner-verbrennen-die-Welt-1180b395a2ae80b18502ea30c75ffa91",
+      "content": "[https://perspective-daily.de/article/3046-maenner-verbrennen-unsere-welt-so-koennen-wir-sie-aufhalten/OKqd4hpS](<https://perspective-daily.de/article/3046-maenner-verbrennen-unsere-welt-so-koennen-wir-sie-aufhalten/OKqd4hpS>)\n\n**Weniger Männer verbrennen die Welt**\n\n- Weniger Männer = \n\n  - Putin, Trump, Murdoch Bin Salman\n\n  - männl. Wählerschaft\n\n  - Ideologie: Öl & Motor - Identität, \n  Marktradikalismus, Sozialdarwinismus\n\n  - Staaten: Saudi Arabien, Katar, Russland, Aserbaidschan\n\n  - angeschlossene Profiteure\n\n    - Banken, Private Equity, Fonds\n    (”Carbon Bubble”)\n\n  - Netzwerke: Atlas Netzwerk - Prometheus Institut\n\n- verbrennen = \n\n  - fossile Brennstoffe fördern, verkaufen, verbrennen (CO2)\n\n  - Profit (3 Milliarden pro Tag)\n\n  - Erneuerbare Energien ausbremsen (Desinformation, Lobbyismus)\n\n- die Welt = \n\n  - fossile Brennstoffe = klimaschädlich\n\n  - erneuerbare Energie könnten fast in allen Bereichen ersetzen\n\n    - günstiger & umweltfreundlicher\n\n[https://docs.google.com/document/d/1QcuCinOjKnbXSIAZTDEdj8q8Kio31qF3jUTM9Nu4wFw/edit#heading=h.b3u4p8z1ikmw](<https://docs.google.com/document/d/1QcuCinOjKnbXSIAZTDEdj8q8Kio31qF3jUTM9Nu4wFw/edit#heading=h.b3u4p8z1ikmw>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "1180b395-a2ae-8033-b046-eba88eff8407"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "1180b395-a2ae-8002-9d83-f1c155373864",
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1130b395-a2ae-808b-81d3-c9efe4aa9afb",
+      "title": "Woke-Culture begünstigt Opfer-Bewusstsein",
+      "notionUrl": "https://app.notion.com/p/Woke-Culture-beg-nstigt-Opfer-Bewusstsein-1130b395a2ae808b81d3c9efe4aa9afb",
+      "content": "Anti Woke\n\n- Indem man jemanden zum Opfer stilisiert,\ninjiziert man überhaupt erst das Opfer-Bewusstsein\n\n  - gut gemeint, aber: tyrannisch\n\n→ Besser:\n\n- nicht: auf Vergangenheit / Opfer-Status fokussieren,\nsondern: auf Gegenwart und Potentiale \n→ wie wird man erfolgreich?\n(nicht: wie wird man benachteiligt?)\n\n[https://youtu.be/GbV6iW26h-Q?si=8nv7Fz9vodfBaXWc&t=1456](<https://youtu.be/GbV6iW26h-Q?si=8nv7Fz9vodfBaXWc&t=1456>)\n\n(etwas zurückspulen)\n\n- Grund Problem: Thomas Sowell → mehr: things that sound good,\nstatt: things that work\n\n  - → Social Media ist Schuld\n\nBsp: Black Lives matter - George Floyd\n→ Polizei-Kritik → Polizei zieht sich zurück → Schwarze sterben, wegen wachsender Kriminalität (Polizei hätte geholfen)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1130b395-a2ae-801b-8058-d8ee625dbf5c",
+      "title": "Man muss seine Gesellschaft lieben, um sie zu verteidigen",
+      "notionUrl": "https://app.notion.com/p/Man-muss-seine-Gesellschaft-lieben-um-sie-zu-verteidigen-1130b395a2ae801b8058d8ee625dbf5c",
+      "content": "→ against Woke-culture\n\n→ too much criticism: imperialism, capitalism, colonialism…\n\n“If you thought your society was bad - why would you defend it?\nWhy would you teach its values to your children?\nWhy would you want it to persevere and continue to exist?”\n\n[https://youtu.be/GbV6iW26h-Q?si=VasFMsfs2Hvfatd5&t=396](<https://youtu.be/GbV6iW26h-Q?si=VasFMsfs2Hvfatd5&t=396>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "10e0b395-a2ae-80c6-9b07-e1cf973ba570",
+      "title": "Es ist fraglich, ob die Seele nach dem Tod weiterleben kann",
+      "notionUrl": "https://app.notion.com/p/Es-ist-fraglich-ob-die-Seele-nach-dem-Tod-weiterleben-kann-10e0b395a2ae80c69b07e1cf973ba570",
+      "content": "[Blue-Skinned Gods](<https://app.notion.com/p/10e0b395a2ae80088a8cf1be79b341f3>) \n\n> I didn’t know if a person could leave a body and still be a person. And the body they left behind - was that body a person?\n\n![image](<https://prod-files-secure.s3.us-west-2.amazonaws.com/8eaef8ad-bdbf-4c81-b5ac-7e98c535cd46/b03cbac9-bc02-4ec8-b778-ead3aabe2eb2/image.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4665CRITV6S%2F20261214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261214T145023Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEKf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCaPgMwrHv7qnRm09jQddRHk9mqPlgYJ%2FkQjnhTQLJ5rwIgdQyRLYfpgvx17XaTa%2FXDYSiz4SqhAF3O2Jiqj%2FzbnHkq%2FwMIbxAAGgw2Mzc0MjMxODM4MDUiDHe1sAZr3akmtbr4hyrcA3XZsLEo7omNYA%2FArYprwjrWgR01dU9qxuuPWZUA0V1vvxNCVUbnFsiZdt2mUknvKa03LVj4kNt5Zxu9p9bPRN%2BK2b8tKFIiQ95qxi3N5CrAMphp3DXaagOgS7rLd5MENM6H%2B%2BiddB%2FRHITUlE1xhsLc6xIBaj1D8Exx%2BhHmY3sM2gO%2B9g4hRrctp%2B0CU%2FxulYp786nNfxzpGLjs1y3%2FEJyF4sooEK1rQs2TyO904zw6wG872vH8Ala1krxcHcBjEEF9ieYXu8xttpBn6ichOCTP65NRMgBGppSbOnuIZELagnUEajgcLCWuL%2FIuEBLvdrZo1hw1lWT5uOBg%2FiOYMB9buw2IKQUOCeV4aEp%2F7qs6uGsjsGKfDqnT77TfLuGkxClYnBh%2Fa08QPbCbKYBY2ky6BH7Dm1FLA0AJ74fTY6m2ExG1pMlllXQ%2Bn85IS%2BW0RRmF39DlbtntSfWyw%2BgyU6YIxkrF5dgF6cSby7u96rdXieWsM7HeEGHsKKm2hEdEScHGRfi%2B%2BjwmQXSFLmIblLO6U4zXAY1gXiaJJMGBhLGf%2FRf5kGv098Uo3KsYM058Lw7JglpyJRf2YRsau9Vl5APFbeHnc7hz5vp6C1ZQDRP3xgpCcZK91xZypNMeMO3%2B%2F9gGOqUBUO4NicM1d%2BuYzzz8T2g76R7XU3tpYAwXuIsuia9tI8fQr9TKv0Inrtg3vsrLkFBWaAvOP0UyrIe%2FlbIzwGdjBktOxXgHPynlh8k%2BvNjZnUsIGpF%2F7cMVr50f4%2Fu%2B709erd6Nmpbhk%2FDCW32YtBCMxSxX9VFyL%2FJedVenLu4IeH10sovHO9Q%2F83fwKwHPci%2B4pVfeFqDiHlxAx6MQbFZnub2hDpTA&X-Amz-Signature=648783b5f8f763a6b6606614bce07c10c7e5e77d9ae4eadb6459b47cd27bcf8e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject&x-notion-signing-id=a397a1934a9889d0&x-notion-source=api>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "95d8b82b-f83a-44f5-a7c9-8a22c171429a"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1060b395-a2ae-8076-bd59-fa1ddb499ae5",
+      "title": "Die indischen Fahrgäste finanzierten den kolonialen Gütertransport",
+      "notionUrl": "https://app.notion.com/p/Die-indischen-Fahrg-ste-finanzierten-den-kolonialen-G-tertransport-1060b395a2ae8076bd59fa1ddb499ae5",
+      "content": "Zudem transportierten die Züge vor allem Bodenschätze und Baumwolle. Die Beförderung der Bevölkerung, die zu völlig überhöhten Preisen dritter Klasse reisen musste, war Nebensache, während die Frachttarife nirgendwo auf der Welt so niedrig waren wie in Indien. So **finanzierten praktisch die indischen Fahrgäste den Gütertransport,** von dem hauptsächlich die Kolonialmacht profitierte.\n\n[https://www.monde-diplomatique.de/!6026117](<https://www.monde-diplomatique.de/!6026117>) ",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "1050b395-a2ae-8078-865e-ecf01cb2d8f9",
+      "title": "Identitäts-Sozialismus nimmt die falsche Perspektive ein",
+      "notionUrl": "https://app.notion.com/p/Identit-ts-Sozialismus-nimmt-die-falsche-Perspektive-ein-1050b395a2ae8078865eecf01cb2d8f9",
+      "content": "- **Identitäts-Sozialismus** nimmt die falsche Perspektive ein\n\n  - Vgl: Einstein aus der Perspektive eines Analphebeten\n\n→ D’Souza kommt hier von \n\n- Howard Zinn: The People’s History of America\n→ stellt amerik. Geschichte aus Sicht von Unter-Privilegierten dar\n(Sklaven, Frauen, Arbeitern…)\n→ und kommt zu dem Schluss, dass America nie “great” war\n\n<> D’Souza dagegen: man darf diese Perspektiven nicht nutzen, um die Großartigkeit Amerikas zu beurteilen \n( → Einstein-Bsp als Illustration / ad absurdum )\n\ndiese Argumentation kommt vor in\n\n[United States of Socialism](<https://app.notion.com/p/1050b395a2ae8084b803e63f66137b4c>) \n\nVgl\n\n[https://docs.google.com/document/d/1YsX\\_5gn--zGP6D0lBliTc4Rt1WF3LK243gRtkekIga0/edit#heading=h.oq51pziuckq2](<https://docs.google.com/document/d/1YsX_5gn--zGP6D0lBliTc4Rt1WF3LK243gRtkekIga0/edit#heading=h.oq51pziuckq2>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "76c8c3b8-64f8-45a9-afcd-64889448c962",
+      "title": "In unserem Dasein verhalten wir uns gegenüber dem Nichts - das Nichts hat eine Seins-Struktur",
+      "notionUrl": "https://app.notion.com/p/In-unserem-Dasein-verhalten-wir-uns-gegen-ber-dem-Nichts-das-Nichts-hat-eine-Seins-Struktur-76c8c3b864f845a9afcd64889448c962",
+      "content": "(Anlehnung an Heidegger)\n\n- Logische Aporien begrenzen nur den Verstand\n\n- wir können uns (Dasein) gegenüber dem Nichts *verhalten *\n\n  - Hass, Abwehr, Bedauern,\n  ANGST\n\n- dennoch nichtet das Nichts nicht,\nes wird von Transzendenz getragen\n\nes bleibt: Sein ist volle Positivität\n\nSartre: SN, 1 - Ursprung der Negation - IV phänomenolg. Auffassung des Nichts\n\n→ Sartre führt das weiter aus:\n\n- das Nichts begründet die Verneinung als AKT,\nweil es die Verneinung als SEIN *ist *\n\n→ es gibt eine verneinende Tätigkeit\n\n→ sie muss auf ein negatives Sein gründen\n\n(Struktur des Seins des Geistes, primäre Struktur des Dasein)\n\n→ Gestalt: Form und Hintergrund\n→ enthält eine Negation\n\n“in ihrer inneren Struktur von der Negation bewohnt sind als einer notwendigen Bedingung ihrer Existenz.”",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "f7d5de56-8de9-4b56-8e27-5c4b87e08656"
+        ],
+        "📕 Bücher - Liste": [
+          "9e9678ce-1317-46b6-a7c3-98c910443f3c"
+        ]
+      }
+    },
+    {
+      "id": "d84aa39f-6ab3-4d54-9786-50d0e4c7f3e4",
+      "title": "AI can manipulate money",
+      "notionUrl": "https://app.notion.com/p/AI-can-manipulate-money-d84aa39f6ab34d54978650d0e4c7f3e4",
+      "content": "- money = trust\n\n- trust is based on language\n\n- → money is based on language\n\n- Ai can manipulate language\n\n- → AI can manipulate money\n\n[https://youtu.be/78YN1e8UXdM?si=YBV3qXTFE9SZ2xhh&t=1151](<https://youtu.be/78YN1e8UXdM?si=YBV3qXTFE9SZ2xhh&t=1151>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "a40d0c6c-c6a7-4ffc-8c6a-e1ed449cb1a7",
+      "title": "Leben ist zirkulär",
+      "notionUrl": "https://app.notion.com/p/Leben-ist-zirkul-r-a40d0c6cc6a74ffc8c6ae1ed449cb1a7",
+      "content": "> “In order to create itself, life already has to exist. Cell theory is circular. Marine chemicals build a membrane that’s a prerequisite for synthesising the chemicals needed to build a membrane. The end instigates a beginning. Cells produce the conditions essential for their own creation. Life is circular, atemporal. Every cell an instance of time travel.”\n\n@MacInnes, Martin: In Ascension, Atlantic Books 2023\n\n5 - In Ascension / Oceana (S.392)\n\n[In Ascension](<https://app.notion.com/p/5401bcb873b1451abca1a27db8f7a1f9>) ",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": [
+          "5401bcb8-73b1-451a-bca1-a27db8f7a1f9"
+        ]
+      }
+    },
+    {
+      "id": "b0789715-5aa4-4dfb-9e9c-374d3f50ad82",
+      "title": "Freiheit & Demokratie sind unvereinbar - man braucht einen Führer",
+      "notionUrl": "https://app.notion.com/p/Freiheit-Demokratie-sind-unvereinbar-man-braucht-einen-F-hrer-b07897155aa44dfb9e9c374d3f50ad82",
+      "content": "Im Silicon Valley denken manche, dass Freiheit und Demokratie nicht zusammenpassen. Das erinnert an ein **Argument** aus Hitlers „Mein Kampf“. Er sagt: \n\n**Freiheit braucht Verantwortung**. \n\n- Doch wenn **alle Verantwortung** haben – so wie in einer **Demokratie** alle Bürgerinnen und Bürger mitbestimmen – , hat sie **niemand** so richtig, \n\n  - → und also ist auch **niemand frei.** \n\n- Wenn es einen **Führer** gibt, der die Verantwortung hat, dann ist er **frei**. \n\nDiese **faschistische Idee von Freiheit** findet man bei den **Techmilliardären** wieder. \n\n**Freiheit** heißt für sie, dass **niemand sie begrenzen kann**. \n\nAber in der Demokratie ist man die ganze Zeit von allen anderen begrenzt. Die Techmilliardäre denken **individualistischer** als die Faschisten, nicht entlang von rassistischen oder religiösen Spaltungen. Aber sie teilen mit ihnen die **Demokratiefeindschaft**, und so sehen sie die Trump-Bewegung als ein Instrument, die Demokratie abzuschaffen, denn sie wollen nicht, dass irgendein Joe Schmoe aus der Provinz die Macht hat, zu wählen und von ihnen höhere Steuern zu verlangen.\n\n[https://www.philomag.de/artikel/jason-stanley-wenn-es-faschismus-gibt-brauchen-wir-mehr-polarisierung](<https://www.philomag.de/artikel/jason-stanley-wenn-es-faschismus-gibt-brauchen-wir-mehr-polarisierung>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "8cbbe95e-a508-43bc-8bc5-2a3766535d9d",
+      "title": "Radikal ist nicht geich radikal (Aufklärung <> Islam)",
+      "notionUrl": "https://app.notion.com/p/Radikal-ist-nicht-geich-radikal-Aufkl-rung-Islam-8cbbe95ea50843bc8bc52a3766535d9d",
+      "content": "> Ein dritter Punkt der Übereinstimmung ist für Buruma, dass beide radikale Parteien an universelle Werte glauben. Beide sind überzeugt, für eine gerechte Sache zu kämpfen, und schon aus diesem Grund keine Relativistien. Nachdem er die Grundzüge der Ideen der radikalen Aufklärer skizziert hat, schreibt Buruma: “Dasselbe könnte man aber in gewisser Weise auch von ihrem größten Feind sagen: die modernen heiligen Krieger, beispielsweise den Mörder Theo van Gogh.”\n> Im Einschub “in gewisser Weise” scheint ein Zögern Burumas zum Ausdruck zu kommen. Natürlich, jeder urteilsfähige Autor würde sich bei dieser albernen Übung in Semantik unwohl fühlen. Aber sind diese zwei Positionen wirklich dieselben? Ist ein Krieger mit einem Stift wirklich das selbe wie jemand, der seinen Krieg führt, in dem er Menschen tötet und enthauptet? Sowohl Chamberlain als auch Hitler hat Schnurrbärte, aber es wäre absurd, dieser Ähnlichkeit irgendeine Bedeutung zuzuschreiben. Natürlich sind beide, der radikale Islam und die radikale Aufklärung, “radikal”, aber das macht sie ebenso wenig identisch **wie einen ****radikalen**** Plan zur Linderung des Hungers und Leidens in der Welt** und einen **radikalen**** Plan zur Ausrottung der Juden** oder irgendeine anderen ethnischen oder religiösen Minderheit.\n\n121f\n\nAus [Islam in Europa](<https://app.notion.com/p/b1dd085445614935b942b373fcbe4b39>) \n\n- Paul Cliteur: Krieger ist nicht gleich Krieger\n\n[https://docs.google.com/document/d/1diaxQFRoiEyrr1o0pTYL9IHg2ho5YlXf1-Z6aLMKyZk/edit](<https://docs.google.com/document/d/1diaxQFRoiEyrr1o0pTYL9IHg2ho5YlXf1-Z6aLMKyZk/edit>)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "63032c0c-670c-4ae6-88ee-6fa274a8d1c4",
+      "title": "Die unsichtbare Hand des Marktes regelt alles",
+      "notionUrl": "https://app.notion.com/p/Die-unsichtbare-Hand-des-Marktes-regelt-alles-63032c0c670c4ae688ee6fa274a8d1c4",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [
+          "12d0b395-a2ae-80aa-9f84-f9fb16a2bd5b"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "07a69f44-4bd8-4258-b86b-adc118f35a77",
+      "title": "Das SELBST muss freigelegt werden (Perls)",
+      "notionUrl": "https://app.notion.com/p/Das-SELBST-muss-freigelegt-werden-Perls-07a69f444bd84258b86badc118f35a77",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "3713bdc5-b2d5-4a99-9b28-b2760708f4e9",
+      "title": "Das EGO muss überwunden werden (Buddha)",
+      "notionUrl": "https://app.notion.com/p/Das-EGO-muss-berwunden-werden-Buddha-3713bdc5b2d54a999b28b2760708f4e9",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "22b69f1b-ede2-4a3f-bbeb-7871cab0ff5c",
+      "title": "Das Leben muss untersucht werden (Sokrates)",
+      "notionUrl": "https://app.notion.com/p/Das-Leben-muss-untersucht-werden-Sokrates-22b69f1bede24a3fbbeb7871cab0ff5c",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "b6c1a50e-e6bd-4933-84df-883f89adcedc",
+      "title": "Der Mensch ist ein soziales Tier (Kooperation!)",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-ist-ein-soziales-Tier-Kooperation-b6c1a50ee6bd493384df883f89adcedc",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "e0089fb0-f4dd-43df-ad36-e421da61f84b"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "e7ad0cde-7289-4bb8-a462-226be69f9bbf",
+      "title": "Der Mensch ist des Menschen Wolf (ursprüngliche Konkurrenz)",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-ist-des-Menschen-Wolf-urspr-ngliche-Konkurrenz-e7ad0cde72894bb8a462226be69f9bbf",
+      "content": "Vgl. Hobbes <> Rousseau\n\noder auch (technischer): Doppelte Kontingenz (Luhmann)",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "e0089fb0-f4dd-43df-ad36-e421da61f84b"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "74d07942-4d5c-417d-9a6a-a0e23aecfc1f",
+      "title": "Es gibt nur unsere subjektive Wirklichkeit",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-nur-unsere-subjektive-Wirklichkeit-74d079424d5c417d9a6aa0e23aecfc1f",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "87049783-05ec-4a10-87d0-08c07e4d0988"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "528e6bb3-1a36-42c2-ac0e-aae6e5c1b4e6",
+      "title": "Es gibt eine objektive Wirklichkeit",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-eine-objektive-Wirklichkeit-528e6bb31a3642c2ac0eaae6e5c1b4e6",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "87049783-05ec-4a10-87d0-08c07e4d0988"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "081e2940-5d36-4eff-8d59-f3425c108565",
+      "title": "Es gibt Hoffnung für die Menschheit",
+      "notionUrl": "https://app.notion.com/p/Es-gibt-Hoffnung-f-r-die-Menschheit-081e29405d364eff8d59f3425c108565",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "62ff2475-0102-4e15-b6c8-f70c559e9a4f",
+      "title": "Die Welt geht unter",
+      "notionUrl": "https://app.notion.com/p/Die-Welt-geht-unter-62ff247501024e15b6c8f70c559e9a4f",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [
+          "177b80bd-7367-4964-acb4-f019c05be0d0"
+        ],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "131b6a03-7b90-4f38-b0ab-625af4819ff2",
+      "title": "Der Mensch braucht eine initiale Schutzgemeinschaft (Minimalstaat)",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-braucht-eine-initiale-Schutzgemeinschaft-Minimalstaat-131b6a037b904f38b0ab625af4819ff2",
+      "content": "Nozick “Anarchie, Utopie…”",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "55f4f7cc-c2b7-447f-996d-841e18c3b4dc",
+      "title": "Der Mensch ist nicht allein am Klimawandel Schuld.",
+      "notionUrl": "https://app.notion.com/p/Der-Mensch-ist-nicht-allein-am-Klimawandel-Schuld-55f4f7ccc2b7447f996d841e18c3b4dc",
+      "content": "Auf diesen Gedanken bin ich hier gestoßen:\n\n[https://www.philomag.de/artikel/norbert-bolz-szenarien-sind-nicht-die-wirklichkeit](<https://www.philomag.de/artikel/norbert-bolz-szenarien-sind-nicht-die-wirklichkeit>)\n\n> Das wäre auch eine unvorstellbare Hybris, sich vorzustellen, die Menschen könnten das Klima komplett manipulieren. So verrückt ist wirklich niemand. Sondern vernünftigerweise kann man nur darüber diskutieren, wie groß das Ausmaß der von Menschen verursachten Prozesse ist, die diesen Klimawandel prägen oder mitbestimmen.\n\n(Norbert Bolz)\n\nGut, dass ist keine Argumentation.\nEs passt vielleicht am ehesten zu diesem Muster:\n\n**Appeal to Ridicule**\n\n*Arp, Robert. Bad Arguments (S.118). Wiley. Kindle-Version.*",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    },
+    {
+      "id": "9bc446ab-56e9-48ca-841a-d0f8bb084248",
+      "title": "Die Frau war als Leibeigene freier als im Kapitalismus",
+      "notionUrl": "https://app.notion.com/p/Die-Frau-war-als-Leibeigene-freier-als-im-Kapitalismus-9bc446ab56e948ca841ad0f8bb084248",
+      "content": "→ in “Caliban und die Hexe”",
+      "tags": [],
+      "relations": {
+        "Thesen - CONTRA": [],
+        "Werke": [],
+        "Thesen - PRO": [],
+        "📕 Bücher - Liste": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "035f9e76-e697-4efa-b0f9-46e57afda0a6",
+      "title": "Gibt es einen Gott?",
+      "notionUrl": "https://app.notion.com/p/Gibt-es-einen-Gott-035f9e76e6974efab0f946e57afda0a6",
+      "content": "",
+      "tags": [
+        "PHIL/PSY"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": [
+          "8897563d-40e3-43a3-b4ae-c01706c6329f",
+          "f02b5ae4-8a0f-4ed3-a011-90795861cab5",
+          "95d8b82b-f83a-44f5-a7c9-8a22c171429a"
+        ]
+      },
+      "answer": ""
+    },
+    {
+      "id": "9832e65d-ba75-4282-b6fb-42580af19691",
+      "title": "Was ist der Sinn des Lebens?",
+      "notionUrl": "https://app.notion.com/p/Was-ist-der-Sinn-des-Lebens-9832e65dba754282b6fb42580af19691",
+      "content": "",
+      "tags": [
+        "PHIL/PSY"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": [
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2",
+          "177b80bd-7367-4964-acb4-f019c05be0d0",
+          "95d8b82b-f83a-44f5-a7c9-8a22c171429a",
+          "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772"
+        ]
+      },
+      "answer": ""
+    },
+    {
+      "id": "ea6fb848-2941-441f-b0aa-5edb2bb2127b",
+      "title": "Wer ist böse?",
+      "notionUrl": "https://app.notion.com/p/Wer-ist-b-se-ea6fb8482941441fb0aa5edb2bb2127b",
+      "content": "",
+      "tags": [
+        "PHIL/PSY"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": [
+          "e0089fb0-f4dd-43df-ad36-e421da61f84b",
+          "f02b5ae4-8a0f-4ed3-a011-90795861cab5",
+          "fcb32d5e-b5f2-4220-a285-6f7f03795cb2"
+        ]
+      },
+      "answer": ""
+    },
+    {
+      "id": "8c249223-ac42-415b-abdc-28bebd9606e7",
+      "title": "Wie kann ich die Dinge sehen, wie sie sind?",
+      "notionUrl": "https://app.notion.com/p/Wie-kann-ich-die-Dinge-sehen-wie-sie-sind-8c249223ac42415babdc28bebd9606e7",
+      "content": "",
+      "tags": [
+        "PHIL/PSY"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": [
+          "87049783-05ec-4a10-87d0-08c07e4d0988"
+        ]
+      },
+      "answer": ""
+    },
+    {
+      "id": "3b3d9f58-2c1f-4131-bce3-38262a4cc091",
+      "title": "Wer bin ich wirklich?",
+      "notionUrl": "https://app.notion.com/p/Wer-bin-ich-wirklich-3b3d9f582c1f4131bce338262a4cc091",
+      "content": "",
+      "tags": [
+        "PHIL/PSY"
+      ],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": [
+          "f02b5ae4-8a0f-4ed3-a011-90795861cab5",
+          "95d8b82b-f83a-44f5-a7c9-8a22c171429a",
+          "3c7a572d-7d7d-4f0a-bf21-cb2d6fd9d772"
+        ]
+      },
+      "answer": ""
+    },
+    {
+      "id": "08e0a681-3f3a-4fc7-990f-b6d6bd416572",
+      "title": "Wie lebt man gesund?",
+      "notionUrl": "https://app.notion.com/p/Wie-lebt-man-gesund-08e0a6813f3a4fc7990fb6d6bd416572",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": []
+      },
+      "answer": ""
+    },
+    {
+      "id": "869b8847-1910-47d6-8db0-fe58d8b4fc2f",
+      "title": "Wie steht es wirklich um die Welt?",
+      "notionUrl": "https://app.notion.com/p/Wie-steht-es-wirklich-um-die-Welt-869b8847191047d68db0fe58d8b4fc2f",
+      "content": "vielleicht unnötig,\n\nverwandt mit [Wird die Menschheit überleben?](<https://app.notion.com/p/2e141d09cab744849233a771e71dc835>) \n\nerstmal auftauchen hier: \n\n[https://docs.google.com/document/d/1yjilkHA8EVXUmVGz7hSHMukO0EI\\_1G0OXogts9Dac30/edit#heading=h.46aav34r5uvz](<https://docs.google.com/document/d/1yjilkHA8EVXUmVGz7hSHMukO0EI_1G0OXogts9Dac30/edit#heading=h.46aav34r5uvz>)\n\nund da wird der Kontext klar:\n\nwie kann man zwischen Pessimismus und Optimismus unterscheiden?\n\nMan will ja *Gründe *für oder gegen eine Sicht haben\n\nAnregeungen:\n\n- Factfulness\n\n- 10 Milliarden",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": []
+      },
+      "answer": ""
+    },
+    {
+      "id": "83ac5db1-92af-452c-beeb-31ddcfd0376a",
+      "title": "Gibt es ein Leben nach dem Tod?",
+      "notionUrl": "https://app.notion.com/p/Gibt-es-ein-Leben-nach-dem-Tod-83ac5db192af452cbeeb31ddcfd0376a",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [
+          "c2fbb275-6e4d-49ab-b4fa-706ffbd9ca08",
+          "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b"
+        ],
+        "Thesen": []
+      },
+      "answer": ""
+    },
+    {
+      "id": "2e141d09-cab7-4484-9233-a771e71dc835",
+      "title": "Wird die Menschheit überleben?",
+      "notionUrl": "https://app.notion.com/p/Wird-die-Menschheit-berleben-2e141d09cab744849233a771e71dc835",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [
+          "030c4c47-ef6f-47ab-b414-415f28ba660c"
+        ],
+        "Thesen": []
+      },
+      "answer": ""
+    },
+    {
+      "id": "d59abd41-82dc-41b7-b702-2fb05eb3d9a8",
+      "title": "Was ist der Mensch?",
+      "notionUrl": "https://app.notion.com/p/Was-ist-der-Mensch-d59abd4182dc41b7b7022fb05eb3d9a8",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [],
+        "Thesen": []
+      },
+      "answer": ""
+    },
+    {
+      "id": "ee96de00-c560-43f4-bc00-7c7d928f292b",
+      "title": "Wie werde ich glücklich?",
+      "notionUrl": "https://app.notion.com/p/Wie-werde-ich-gl-cklich-ee96de00c56043f4bc007c7d928f292b",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Creative Content (Web)": [
+          "a38751b5-ab2c-4ef9-b2bf-1c2c7f838f7d"
+        ],
+        "Thesen": []
+      },
+      "answer": ""
+    }
+  ],
+  "references": [
+    {
+      "id": "51c657bf-7d64-4b64-b9c8-d5d6e5401a2b",
+      "title": "Nach-Tod im Buddhismus",
+      "notionUrl": "https://app.notion.com/p/Nach-Tod-im-Buddhismus-51c657bf7d644b64b9c8d5d6e5401a2b",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Begriffe": [
+          "612fe91c-aced-4704-8ebc-302e13d8c68f",
+          "6e8ebf37-eecf-46c7-81b5-895133fdb414"
+        ],
+        "Fragen & Antworten": [
+          "83ac5db1-92af-452c-beeb-31ddcfd0376a"
+        ],
+        "Philosophen": [
+          "3ad6ed07-446a-4b14-ac35-d8c8492ba631"
+        ],
+        "Thesen": [
+          "95d8b82b-f83a-44f5-a7c9-8a22c171429a"
+        ],
+        "Kontexte": [
+          "a7ebcb4f-39da-4782-82e2-4e3c7b47af71"
+        ],
+        "Werke": [
+          "c732a759-d552-4e83-8e7f-6c5b630f92e4"
+        ]
+      },
+      "properties": {
+        "Status Text": {
+          "id": "3a7fed43-124e-497b-8c7c-48a2c15f2e0d",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Bemerkungen": "",
+        "Last edited time": "2024-05-25T11:06:00.000Z",
+        "Export & Website-Integration": false,
+        "Ort": "",
+        "Sprint": [],
+        "Status Bilder": {
+          "id": "c6056964-bd02-4d43-a7f8-9e98019b0610",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Geplantes Datum zur Ausarbeitung": {
+          "start": "2024-06-14",
+          "end": null,
+          "time_zone": null
+        }
+      }
+    },
+    {
+      "id": "2e60b395-a2ae-80b7-bf57-dd9df0000809",
+      "title": "Inside the Cosmic Mind",
+      "notionUrl": "https://app.notion.com/p/Inside-the-Cosmic-Mind-2e60b395a2ae80b7bf57dd9df0000809",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [
+          "2e60b395-a2ae-8066-8b6f-d673655386e4"
+        ],
+        "Herausgeber": [],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": 2014,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "048cdd5a-b270-44ae-85c0-5de9c1aba8a2",
+          "name": "Nicht begonnen",
+          "color": "default"
+        },
+        "Auflage": null,
+        "Kategorie": [
+          {
+            "id": "a4d52fb5-33c8-41ca-9d8f-377a295462f8",
+            "name": "Sachbuch",
+            "color": "blue"
+          }
+        ],
+        "Print": false,
+        "Created time": "2026-01-12T10:09:00.000Z",
+        "ISBN": "",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [
+            {
+              "type": "multi_select",
+              "multi_select": []
+            }
+          ],
+          "function": "show_unique"
+        },
+        "Untertitel": "Archetypal Astrology and the New Cosmology",
+        "Last edited time": "2026-01-12T10:41:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [
+          {
+            "id": "a9f12fb3-c4b6-4f32-9ac1-01d28902bd48",
+            "name": "Floris",
+            "color": "gray"
+          }
+        ],
+        "Gekauft auf Plattform": [
+          {
+            "id": "7b3bf08a-cf44-48cc-b6e4-8a03ce6ee1f2",
+            "name": "Amazon Kindle",
+            "color": "blue"
+          }
+        ],
+        "EPub - Gemeinfrei": false,
+        "Themen": [
+          {
+            "id": "a7943840-7605-4367-8b1e-9f84151b3cf3",
+            "name": "Astrologie",
+            "color": "green"
+          },
+          {
+            "id": "e51394c1-3966-4abe-86ab-53cfdea54a64",
+            "name": "Esoterik",
+            "color": "red"
+          },
+          {
+            "id": "b3df28b2-caaa-4d37-9a93-765752106481",
+            "name": "Philosophie",
+            "color": "red"
+          },
+          {
+            "id": "c5902798-d86f-4466-8fdc-8d4a00490f6e",
+            "name": "Astronomie",
+            "color": "orange"
+          },
+          {
+            "id": "39445587-2d0d-4ea3-9b60-3163b91f43e1",
+            "name": "Bewusstsein",
+            "color": "green"
+          }
+        ],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": "@Wyss, Phoebe: Inside the Cosmic Mind, Floris 2014"
+        }
+      }
+    },
+    {
+      "id": "2ce0b395-a2ae-80d6-9290-d55f79088a22",
+      "title": "You Are the Universe",
+      "notionUrl": "https://app.notion.com/p/You-Are-the-Universe-2ce0b395a2ae80d69290d55f79088a22",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [],
+        "Herausgeber": [],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": null,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "048cdd5a-b270-44ae-85c0-5de9c1aba8a2",
+          "name": "Nicht begonnen",
+          "color": "default"
+        },
+        "Auflage": null,
+        "Kategorie": [
+          {
+            "id": "a4d52fb5-33c8-41ca-9d8f-377a295462f8",
+            "name": "Sachbuch",
+            "color": "blue"
+          }
+        ],
+        "Print": false,
+        "Created time": "2025-12-19T14:29:00.000Z",
+        "ISBN": "",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [],
+          "function": "show_unique"
+        },
+        "Untertitel": "",
+        "Last edited time": "2025-12-20T11:55:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [],
+        "Gekauft auf Plattform": [
+          {
+            "id": "7b3bf08a-cf44-48cc-b6e4-8a03ce6ee1f2",
+            "name": "Amazon Kindle",
+            "color": "blue"
+          }
+        ],
+        "EPub - Gemeinfrei": false,
+        "Themen": [
+          {
+            "id": "c5902798-d86f-4466-8fdc-8d4a00490f6e",
+            "name": "Astronomie",
+            "color": "orange"
+          },
+          {
+            "id": "39445587-2d0d-4ea3-9b60-3163b91f43e1",
+            "name": "Bewusstsein",
+            "color": "green"
+          },
+          {
+            "id": "e51394c1-3966-4abe-86ab-53cfdea54a64",
+            "name": "Esoterik",
+            "color": "red"
+          }
+        ],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": ": You Are the Universe,"
+        }
+      }
+    },
+    {
+      "id": "1b50b395-a2ae-8050-80bc-e93f6f23869b",
+      "title": "Kapitalismus ohne Demokratie",
+      "notionUrl": "https://app.notion.com/p/Kapitalismus-ohne-Demokratie-1b50b395a2ae805080bce93f6f23869b",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [
+          "55cd970a-5d14-453d-9b0f-9a7d511eaa6e"
+        ],
+        "Herausgeber": [],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": 2024,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "048cdd5a-b270-44ae-85c0-5de9c1aba8a2",
+          "name": "Nicht begonnen",
+          "color": "default"
+        },
+        "Auflage": null,
+        "Kategorie": [
+          {
+            "id": "a4d52fb5-33c8-41ca-9d8f-377a295462f8",
+            "name": "Sachbuch",
+            "color": "blue"
+          }
+        ],
+        "Print": false,
+        "Created time": "2025-03-13T19:36:00.000Z",
+        "ISBN": "",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [
+            {
+              "type": "multi_select",
+              "multi_select": []
+            }
+          ],
+          "function": "show_unique"
+        },
+        "Untertitel": "Wie Marktradikale die Welt in Mikronationen, Privatstädte und Steueroasen zerlegen wollen",
+        "Last edited time": "2025-03-13T19:37:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [
+          {
+            "id": "a3a265b4-f716-47c7-a281-ae3e57847145",
+            "name": "bpp",
+            "color": "default"
+          }
+        ],
+        "Gekauft auf Plattform": [],
+        "EPub - Gemeinfrei": false,
+        "Themen": [],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": "@Slobodian, Quinn: Kapitalismus ohne Demokratie, bpp 2024"
+        }
+      }
+    },
+    {
+      "id": "95d08cfb-4158-4f17-8c76-6ca9755c8f6e",
+      "title": "New Dark Age",
+      "notionUrl": "https://app.notion.com/p/New-Dark-Age-95d08cfb41584f178c766ca9755c8f6e",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [
+          "de153508-cbda-4d8a-b2ac-ac864c755679"
+        ],
+        "Herausgeber": [],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": 2019,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "048cdd5a-b270-44ae-85c0-5de9c1aba8a2",
+          "name": "Nicht begonnen",
+          "color": "default"
+        },
+        "Auflage": null,
+        "Kategorie": [
+          {
+            "id": "a4d52fb5-33c8-41ca-9d8f-377a295462f8",
+            "name": "Sachbuch",
+            "color": "blue"
+          }
+        ],
+        "Print": false,
+        "Created time": "2023-11-12T16:44:00.000Z",
+        "ISBN": "9783406741777",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [
+            {
+              "type": "multi_select",
+              "multi_select": []
+            }
+          ],
+          "function": "show_unique"
+        },
+        "Untertitel": "Der Sieg der Technologie und das Ende der Zukunft",
+        "Last edited time": "2025-12-20T12:11:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [
+          {
+            "id": "3310e1fe-0b09-41df-9c05-f34c4c9255b9",
+            "name": "Beck",
+            "color": "gray"
+          }
+        ],
+        "Gekauft auf Plattform": [
+          {
+            "id": "7b3bf08a-cf44-48cc-b6e4-8a03ce6ee1f2",
+            "name": "Amazon Kindle",
+            "color": "blue"
+          }
+        ],
+        "EPub - Gemeinfrei": false,
+        "Themen": [
+          {
+            "id": "3a0d5fd7-64d3-4797-aead-aab5f6a893ee",
+            "name": "KI",
+            "color": "brown"
+          },
+          {
+            "id": "716f26db-6c66-426c-8b31-5617bc598047",
+            "name": "Weltordnung",
+            "color": "red"
+          }
+        ],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": "@Bridle, James: New Dark Age, Beck 2019"
+        }
+      }
+    },
+    {
+      "id": "9e9678ce-1317-46b6-a7c3-98c910443f3c",
+      "title": "Jean-Paul Sartre: Das Sein und das Nichts",
+      "notionUrl": "https://app.notion.com/p/Jean-Paul-Sartre-Das-Sein-und-das-Nichts-9e9678ce131746b6a7c398c910443f3c",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [
+          "b81fabe2-f2e3-4bd8-80fb-43905e071868"
+        ],
+        "Herausgeber": [
+          "b81fabe2-f2e3-4bd8-80fb-43905e071868",
+          "acabbc58-c1aa-4d65-89b0-eed1445cd70f"
+        ],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": 2014,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "048cdd5a-b270-44ae-85c0-5de9c1aba8a2",
+          "name": "Nicht begonnen",
+          "color": "default"
+        },
+        "Auflage": 2,
+        "Kategorie": [
+          {
+            "id": "a4d52fb5-33c8-41ca-9d8f-377a295462f8",
+            "name": "Sachbuch",
+            "color": "blue"
+          }
+        ],
+        "Print": false,
+        "Created time": "2024-01-10T11:32:00.000Z",
+        "ISBN": "",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [
+            {
+              "type": "multi_select",
+              "multi_select": []
+            }
+          ],
+          "function": "show_unique"
+        },
+        "Untertitel": "",
+        "Last edited time": "2025-12-19T11:49:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [
+          {
+            "id": "b504afd5-fd94-4564-8cf8-d3a10796d709",
+            "name": "De Gruyter",
+            "color": "purple"
+          }
+        ],
+        "Gekauft auf Plattform": [
+          {
+            "id": "7b3bf08a-cf44-48cc-b6e4-8a03ce6ee1f2",
+            "name": "Amazon Kindle",
+            "color": "blue"
+          }
+        ],
+        "EPub - Gemeinfrei": false,
+        "Themen": [
+          {
+            "id": "b3df28b2-caaa-4d37-9a93-765752106481",
+            "name": "Philosophie",
+            "color": "red"
+          }
+        ],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": "@Schumacher, Bernard N.: Jean-Paul Sartre: Das Sein und das Nichts, De Gruyter 2014"
+        }
+      }
+    },
+    {
+      "id": "5401bcb8-73b1-451a-bca1-a27db8f7a1f9",
+      "title": "In Ascension",
+      "notionUrl": "https://app.notion.com/p/In-Ascension-5401bcb873b1451abca1a27db8f7a1f9",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "📗 Leseliste": [],
+        "Werk (sekundär)": [],
+        "Autor": [
+          "e1ed3d82-2e9d-42bb-8e02-de867bbb392b"
+        ],
+        "Herausgeber": [],
+        "Werk (primär)": []
+      },
+      "properties": {
+        "Erscheinungsjahr": 2023,
+        "Reihe": [],
+        "Sprache": [],
+        "Lese-Status": {
+          "id": "Ujmr",
+          "name": "Angelesen",
+          "color": "yellow"
+        },
+        "Auflage": null,
+        "Kategorie": [
+          {
+            "id": "f5796420-680d-4a08-9540-32c616a1b05f",
+            "name": "Belletristik",
+            "color": "default"
+          }
+        ],
+        "Print": false,
+        "Created time": "2024-09-02T06:08:00.000Z",
+        "ISBN": "9781838956264",
+        "Land (Autor)": {
+          "type": "array",
+          "array": [
+            {
+              "type": "multi_select",
+              "multi_select": []
+            }
+          ],
+          "function": "show_unique"
+        },
+        "Untertitel": "",
+        "Last edited time": "2024-09-27T08:52:00.000Z",
+        "Bemerkungen": "",
+        "Verlag": [
+          {
+            "id": "994223dd-adad-4ad5-9934-d664f76ca532",
+            "name": "Atlantic Books",
+            "color": "default"
+          }
+        ],
+        "Gekauft auf Plattform": [],
+        "EPub - Gemeinfrei": false,
+        "Themen": [],
+        "URL": null,
+        "Zitierweise (kurz)": {
+          "type": "string",
+          "string": "@MacInnes, Martin: In Ascension, Atlantic Books 2023"
+        }
+      }
+    },
+    {
+      "id": "c2fbb275-6e4d-49ab-b4fa-706ffbd9ca08",
+      "title": "Medium Vs Protestantin - Zitat",
+      "notionUrl": "https://app.notion.com/p/Medium-Vs-Protestantin-Zitat-c2fbb2756e4d49abb4fa706ffbd9ca08",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Begriffe": [],
+        "Fragen & Antworten": [
+          "83ac5db1-92af-452c-beeb-31ddcfd0376a"
+        ],
+        "Philosophen": [],
+        "Thesen": [],
+        "Kontexte": [],
+        "Werke": []
+      },
+      "properties": {
+        "Status Text": {
+          "id": "3a7fed43-124e-497b-8c7c-48a2c15f2e0d",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Bemerkungen": "",
+        "Last edited time": "2024-04-05T19:48:00.000Z",
+        "Export & Website-Integration": false,
+        "Ort": "",
+        "Sprint": [],
+        "Status Bilder": {
+          "id": "c6056964-bd02-4d43-a7f8-9e98019b0610",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Geplantes Datum zur Ausarbeitung": {
+          "start": "2025-01-15",
+          "end": null,
+          "time_zone": null
+        }
+      }
+    },
+    {
+      "id": "030c4c47-ef6f-47ab-b414-415f28ba660c",
+      "title": "Florence Gaub - Zitat ",
+      "notionUrl": "https://app.notion.com/p/Florence-Gaub-Zitat-030c4c47ef6f47abb414415f28ba660c",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Begriffe": [
+          "0b203c06-aadf-4b94-aadb-85c9d45bf3b3"
+        ],
+        "Fragen & Antworten": [
+          "2e141d09-cab7-4484-9233-a771e71dc835"
+        ],
+        "Philosophen": [],
+        "Thesen": [],
+        "Kontexte": [],
+        "Werke": []
+      },
+      "properties": {
+        "Status Text": {
+          "id": "3a7fed43-124e-497b-8c7c-48a2c15f2e0d",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Bemerkungen": "",
+        "Last edited time": "2024-05-25T11:01:00.000Z",
+        "Export & Website-Integration": false,
+        "Ort": "",
+        "Sprint": [],
+        "Status Bilder": {
+          "id": "c6056964-bd02-4d43-a7f8-9e98019b0610",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Geplantes Datum zur Ausarbeitung": {
+          "start": "2024-08-24",
+          "end": null,
+          "time_zone": null
+        }
+      }
+    },
+    {
+      "id": "a38751b5-ab2c-4ef9-b2bf-1c2c7f838f7d",
+      "title": "Die Tafeln von Chartres - Das Sehen",
+      "notionUrl": "https://app.notion.com/p/Die-Tafeln-von-Chartres-Das-Sehen-a38751b5ab2c4ef9b2bf1c2c7f838f7d",
+      "content": "",
+      "tags": [],
+      "relations": {
+        "Begriffe": [
+          "171b58d1-602e-4fb4-b1b8-39d25141dc01"
+        ],
+        "Fragen & Antworten": [
+          "ee96de00-c560-43f4-bc00-7c7d928f292b"
+        ],
+        "Philosophen": [],
+        "Thesen": [],
+        "Kontexte": [
+          "2991e2d7-22fe-48d4-8e07-671c0e0f93b4"
+        ],
+        "Werke": []
+      },
+      "properties": {
+        "Status Text": {
+          "id": "3a7fed43-124e-497b-8c7c-48a2c15f2e0d",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Bemerkungen": "",
+        "Last edited time": "2024-04-05T19:48:00.000Z",
+        "Export & Website-Integration": false,
+        "Ort": "",
+        "Sprint": [],
+        "Status Bilder": {
+          "id": "c6056964-bd02-4d43-a7f8-9e98019b0610",
+          "name": "Not started",
+          "color": "default"
+        },
+        "Geplantes Datum zur Ausarbeitung": {
+          "start": "2025-01-15",
+          "end": null,
+          "time_zone": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+@layer modules {
+    .reading-column { --col-start: 3; --col-end: -3; min-width: 0; }
+    .page-header { padding-block: 1.5rem; border-bottom: 1px solid var(--foreground-color-1); }
+    .page-header nav { display: flex; flex-wrap: wrap; gap: .5rem; font-size: .875rem; }
+    main { padding-block: 3rem 4rem; }
+    .page-footer { padding-block: 1.5rem; border-top: 1px solid var(--foreground-color-1); font-size: .875rem; }
+    .eyebrow { font-size: .875rem; font-style: italic; }
+    .overview-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1.5rem 2rem; }
+    .prose .entry-list { list-style: none; padding: 0; }
+    .entry-list li { border-bottom: 1px solid var(--foreground-color-1); }
+    .entry-list a { display: block; padding-block: .75rem; text-decoration: none; }
+    .entry-list a:hover { text-decoration: underline; }
+    .prose .entry-list li + li { margin-block-start: 0; }
+    .section-count { font-family: var(--font-main); font-size: .875rem; font-weight: 400; }
+    .relations { margin-block-start: 3rem; padding-block-start: 2rem; border-top: 1px solid var(--foreground-color-1); }
+    .prose .relations h2:first-child { margin-block-start: 0; }
+    .prose .source-link { margin-block-start: 3rem; font-size: .875rem; }
+    .prose blockquote { margin: 1.5rem 0; padding-inline-start: 1.5rem; border-inline-start: 2px solid currentColor; font-style: italic; }
+    .prose img { max-width: 100%; height: auto; }
+    .prose table { display: block; overflow-x: auto; border-collapse: collapse; margin-block: 1rem; }
+    .prose :is(td, th) { padding: .5rem; border: 1px solid var(--foreground-color-1); }
+    .prose a { overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .skip-link { position: absolute; inset-inline-start: 1rem; top: -10rem; padding: .5rem; background: var(--background-color-1); z-index: 1; }
+    .skip-link:focus { top: .5rem; }
+}
